@@ -1,21 +1,21 @@
 # slop2steps
 
-A Codex skill for reading mathematical papers at your own pace. It turns a PDF, LaTeX file, or Markdown source into a versioned review with a proof map, source-linked steps, and flagged gaps.
+A Codex skill for reading long AI-generated papers and reports across subjects. Give it a PDF, LaTeX file, or Markdown source to get a versioned review with short, source-linked steps and flagged gaps.
 
 For first-time setup, see [Install](#install).
 
-## 1. Turn a paper into a slop2steps file
+## 1. Turn a document into a slop2steps file
 
-1. **Give the paper to a senior agent.** Attach the PDF, LaTeX, or Markdown source in Codex and say `$slop2steps Convert this paper.`
-2. **Answer the opening questions.** Choose a short paper ID such as `elliptic-pde`. Tell the agent what you know and what you’re learning. For example, “I know real analysis. I’m new to weak solutions.” You can also name a theorem to prioritize, a section to skip, or a preferred language.
-3. **Choose a step budget.** The agent recommends a level based on your background and the proof. Choose **Standard** (1–200 steps), **Fine** (200–500), **Very fine** (501+), or give a custom maximum.
-4. **Get the review.** The agent saves a versioned Markdown file by default, such as `elliptic-pde-v1.md`, and gives you a brief overview in chat. The overview links to key steps and points out gaps that affect the main result.
+1. **Give the document to a senior agent.** Attach the PDF, LaTeX, or Markdown source in Codex and say `$slop2steps Convert this document.`
+2. **Answer the opening questions.** Choose a short paper ID such as `climate-policy`. Tell the agent what you know and what you’re learning. For example, “I know climate policy. I’m new to the methods used in this report.” You can also name a claim or theorem to prioritize, a section to skip, or a preferred language.
+3. **Choose a step budget.** The agent recommends a level based on your background and the document’s scope and complexity. Choose **Standard** (1–200 steps), **Fine** (200–500), **Very fine** (501+), or give a custom maximum.
+4. **Get the review.** The agent saves a versioned Markdown file by default, such as `climate-policy-v1.md`, and gives you a brief overview in chat. For general documents, it maps the main claims to supporting evidence and flags missing support. For mathematical papers, it maps the proof and its dependencies.
 
 ## 2. Read the saved file
 
 1. **Open it with a file-editing agent.** Invoke `$slop2steps` on the saved Markdown. In this session, the agent takes the junior reading role.
 2. **Type `go`.** The agent shows the command list before Step 1. Each `go` opens one step and saves it as `read`.
-3. **Talk through the math.** Ask a question, share an observation, or explain where you got stuck. The agent responds and saves your words and its answer together as a remark below the relevant step.
+3. **Talk through what you’re reading.** Ask a question, share an observation, or explain where you got stuck. The agent responds and saves your words and its answer together as a remark below the relevant step.
 4. **Continue at your pace.** Type `go` when you’re ready. If you return in a new chat, open the same file and jump to the step ID where you want to resume.
 
 ## 3. Commands and reading tips
@@ -29,7 +29,7 @@ For first-time setup, see [Install](#install).
 | `unread` or `unread P001-S001` | Reset the current or named step’s reading marker. |
 | `revise: <change>` | Edit existing content within the scope you specify. |
 
-- Look for ★ at theorem, lemma, and claim statements and at proof endings. Follow source links to check the original passage and follow any flags that affect the result.
+- Use source links to inspect the evidence for a claim and check any flags that affect the conclusion. In mathematical papers, look for ★ at theorem, lemma, and claim statements and at proof endings.
 - Use the `P…-S…` ID when referring to a step across sessions. The number in `Step 12 — P003-S002` shows its current position in the file.
 - Start an edit request with `revise:`, for example `revise: clarify the last inference in P001-S001`. Ordinary suggestions are saved as remarks, so you can discuss a possible correction while keeping the original step in view.
 

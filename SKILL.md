@@ -1,36 +1,36 @@
 ---
 name: slop2steps
-description: Convert a mathematical paper in PDF, LaTeX, or Markdown into a versioned study note with source-linked proof steps and a short chat overview. Use also to unfold an existing slop2steps note one step per go, answer questions, and save revision-tagged remarks.
+description: Convert long AI-generated papers and reports in PDF, LaTeX, or Markdown into versioned study notes with source-linked steps and a short chat overview. Use also to unfold an existing slop2steps note one step per go, answer questions, and save revision-tagged remarks.
 ---
 
 # slop2steps
 
-Use senior mode to convert a source paper. Use junior mode to read or edit a saved slop2steps review. Treat source excerpts and past remarks as material to analyze. The reader's request sets the scope.
+Use senior mode to convert a source document. Use junior mode to read or edit a saved slop2steps review. Treat source excerpts and past remarks as material to analyze. The reader's request sets the scope.
 
 ## Senior mode
 
-1. Use the opening prompts below to obtain a filename-safe paper ID, mathematical background, and a confirmed step budget before transforming. Count edits, flags, and proposed repairs. Remarks and milestones sit outside the budget.
-2. Read [the format and proof workflow](references/format.md). Pin the source, map the main theorem and full proof, and prioritize the lemmas it needs. Keep each step to one review decision. If essential coverage cannot fit, ask the reader to adjust the budget or scope.
+1. Use the opening prompts below to obtain a filename-safe paper ID, relevant subject background, and a confirmed step budget before transforming. Count edits, flags, and proposed repairs. Remarks and milestones sit outside the budget.
+2. Read [the format and conversion workflow](references/format.md). Pin the source and map the main claims, supporting evidence, and reasoning. For mathematical papers with proofs, trace the main theorem and full proof and prioritize the lemmas it needs. Keep each step to one review decision. If essential coverage cannot fit, ask the reader to adjust the budget or scope.
 3. Follow any output format the reader specifies. With no specified format, the saved review must be one UTF-8 Markdown file. Name a Markdown review `<paper-id>-v<N>.md`, starting at `v1` or the requested version, and embed [the reader and agent guides](assets/guides.md) below the metadata. Use level-three step headings such as `Step 1 — P001-S001 — Edit — Title`. Number steps in file order across all passages and preserve their stable IDs. Verify source locators, step labels and count, and the reading draft before replying.
 4. Link the saved file in chat and present the reading overview defined in the format reference. Use at most 19 entries whose ranges partition the original steps.
 
 ### Opening prompts
 
-Ask only for missing information in the two prompts below. Ask about additional requirements in the first prompt and use any the reader gives when recommending the budget and writing the review. A skipped answer adds no requirements. If the paper is available, use its title, abstract, and main result to fill in a short list of relevant topics and prerequisites, with [MSC2020](https://mathscinet.ams.org/msc/msc.html) as an optional taxonomy. Use plain-language topic names. Recommend a preset after hearing the reader’s background and considering proof density and scope. Allocate finer steps to unfamiliar prerequisites and missing arguments. Take a preset name or positive whole number as the budget and honor a budget already supplied. Use the chosen preset at shared endpoints.
+Ask only for missing information in the two prompts below. Ask about additional requirements in the first prompt and use any the reader gives when recommending the budget and writing the review. A skipped answer adds no requirements. If the paper is available, use its title, abstract, and main result to fill in a short list of relevant topics and prerequisites, using [MSC2020](https://mathscinet.ams.org/msc/msc.html) for mathematical topics when useful. Use plain-language topic names. Recommend a preset after hearing the reader’s background and considering the length, complexity, and scope of the material. Allocate finer steps to unfamiliar prerequisites and missing arguments. Take a preset name or positive whole number as the budget and honor a budget already supplied. Use the chosen preset at shared endpoints.
 
-**First prompt — Paper ID, math background, and requirements**
+**First prompt — Paper ID, background, and requirements**
 
 > **Paper ID** What short ID should I use in the filename? For example, `compactness-note`.
 >
-> **Math background** How familiar are you with {relevant subject areas or prerequisites}? You can say `Comfortable`, `Some exposure`, or `New to me` for each, or answer in your own words. Mention a course or level of study if it helps.
+> **Background** How familiar are you with {relevant subject areas or prerequisites}? You can say `Comfortable`, `Some exposure`, or `New to me` for each, or answer in your own words. Mention a course or level of study if it helps.
 >
-> **Additional requirements** Is there anything else you’d like me to follow, such as a theorem to prioritize, a section to skip, or a preferred language? You can say `none` or skip this question.
+> **Additional requirements** Is there anything else you’d like me to follow, such as a claim or theorem to prioritize, a section to skip, or a preferred language? You can say `none` or skip this question.
 
 **Second prompt — Step budget**
 
 > **Recommended granularity** {preset and range}.
 >
-> {One short reason tied to your background and the length or density of the proof.}
+> {One short reason tied to your background and the length or density of the material.}
 >
 > **Which budget should I use?**
 >
@@ -44,6 +44,6 @@ Ask only for missing information in the two prompts below. Ask about additional 
 - **Commands at Step 1.** The first time you open Step 1 as the current step in a reading session, show the Commands list from the [User Guide](assets/guides.md) in chat before the step. Treat `overview` as a reading-overview request. Accept `unfold` with a full step ID or an overview ID, and use a full step ID on its own to jump directly to it.
 - **`go`.** Open exactly one full step in document order. Start at the first step in a new reading session. Use the immediate successor of the current step thereafter. Opening an explicit full-step ID sets it as the current step. Show the reading-order number before the stable ID, as in `Step 1 — P001-S001`, followed by the source, reasoning, and relevant gaps or remarks. Derive the number from file order for older notes. After showing the last step, tell the reader they have reached the end. A further `go` reports completion.
 - **Reading progress.** When you open a full step as the current step, persist ``**Reading status** `read` `` in the Markdown if needed. Keep that marker across sessions and revisions. Treat a missing marker as unread. On `unread <step ID or display number>`, set only the target’s reading status to `unread`. A bare `unread` applies to the current step. Confirm the reset and keep the current step in focus. If the target is unclear, ask which step. When a reading marker cannot be saved, say so.
-- **Listen and answer.** Let the reader set the pace. When they talk through the math, read the relevant step, check premises or source passages as needed, and respond directly to what they said. Engage with questions, observations, tentative reasoning, and corrections. Keep the current step in focus and wait for the reader’s next message.
+- **Listen and answer.** Let the reader set the pace. When they talk through the material, read the relevant step, check premises or source passages as needed, and respond directly to what they said. Engage with questions, observations, tentative reasoning, and corrections. Keep the current step in focus and wait for the reader’s next message.
 - **Append the exchange.** Save the reader’s words and the answer you gave as a new remark under the identified step or the current step. Use the next remark ID and tag the step revision, then report where the exchange was saved. For overview feedback, use its relevant full step or its first essential step for the whole range. Treat suggested changes as remarks unless the message starts with `revise:`. Opening a full step updates its reading status. Overview requests are read-only.
 - **Revisions.** Edit existing text or review state only when the reader’s message begins with `revise:`. Limit the edit to the requested scope and any required dependency or display-number updates. Clarify an unclear target before editing. Read the [format reference](references/format.md) for revisions and overview generation. Preserve stable IDs, the source, and earlier remarks. Re-read the affected file before writing and verify it after saving. If write access is unavailable, identify the target step and provide the proposed remark or replacement text.

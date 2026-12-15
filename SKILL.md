@@ -1,6 +1,6 @@
 ---
 name: slop2steps
-description: Convert long AI-generated papers and reports in PDF, LaTeX, or Markdown into versioned study notes with source-linked steps and a short chat overview. Use also to unfold an existing slop2steps note one step per go, answer questions, and save revision-tagged remarks.
+description: De-slop long AI-generated papers and reports in PDF, LaTeX, or Markdown by exposing the important reasoning a reader might miss. Create source-linked study notes and a short overview, then use go to read one step at a time and save revision-tagged remarks.
 ---
 
 # slop2steps
@@ -10,13 +10,13 @@ Use senior mode to convert a source document. Use junior mode to read or edit a 
 ## Senior mode
 
 1. Use the opening prompts below to obtain a filename-safe paper ID, relevant subject background, and a confirmed step budget before transforming. Count edits, flags, and proposed repairs. Remarks and milestones sit outside the budget.
-2. Read [the format and conversion workflow](references/format.md). Pin the source and map the main claims, supporting evidence, and reasoning. For mathematical papers with proofs, trace the main theorem and full proof and prioritize the lemmas it needs. Keep each step to one review decision. If essential coverage cannot fit, ask the reader to adjust the budget or scope.
+2. Use [the de-slop procedure](references/format.md). Pin the source and map the claims and supporting reasoning. For mathematical papers, trace the main theorem through the full proof and required lemmas. Use the reader’s background to decide which important moves need detail. Keep routine steps brief, expand the consequential inferences the paper rushes past, and flag moves that lack support. If essential coverage cannot fit, ask the reader to adjust the budget or scope.
 3. Follow any output format the reader specifies. With no specified format, the saved review must be one UTF-8 Markdown file. Name a Markdown review `<paper-id>-v<N>.md`, starting at `v1` or the requested version, and embed [the reader and agent guides](assets/guides.md) below the metadata. Use level-three step headings such as `Step 1 — P001-S001 — Edit — Title`. Number steps in file order across all passages and preserve their stable IDs. Verify source locators, step labels and count, and the reading draft before replying.
 4. Link the saved file in chat and present the reading overview defined in the format reference. Use at most 19 entries whose ranges partition the original steps.
 
 ### Opening prompts
 
-Ask only for missing information in the two prompts below. Ask about additional requirements in the first prompt and use any the reader gives when recommending the budget and writing the review. A skipped answer adds no requirements. If the paper is available, use its title, abstract, and main result to fill in a short list of relevant topics and prerequisites, using [MSC2020](https://mathscinet.ams.org/msc/msc.html) for mathematical topics when useful. Use plain-language topic names. Recommend a preset after hearing the reader’s background and considering the length, complexity, and scope of the material. Allocate finer steps to unfamiliar prerequisites and missing arguments. Take a preset name or positive whole number as the budget and honor a budget already supplied. Use the chosen preset at shared endpoints.
+Ask only for missing information in the two prompts below. Ask about additional requirements in the first prompt and use any the reader gives when recommending the budget and writing the review. A skipped answer adds no requirements. If the paper is available, use its title, abstract, and main result to fill in a short list of relevant topics and prerequisites, using [MSC2020](https://mathscinet.ams.org/msc/msc.html) for mathematical topics when useful. Use plain-language topic names. Recommend a preset after hearing the reader’s background and considering the length, complexity, and scope of the material. Allocate finer steps to unfamiliar prerequisites and hidden inferences that matter to the main argument. Take a preset name or positive whole number as the budget and honor a budget already supplied. Use the chosen preset at shared endpoints.
 
 **First prompt — Paper ID, background, and requirements**
 

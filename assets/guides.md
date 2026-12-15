@@ -18,9 +18,9 @@ You can also ask a question or talk through what you read. The agent saves those
 
 By the end, you have worked through the document and built a familiar, de-slopped study note with your questions and answers where you needed them.
 
-### Why it’s easier to read
+### The de-slop procedure
 
-A long AI-generated document can pack several claims into one paragraph and leave their support unclear. slop2steps breaks the material into small, source-linked steps. The overview maps the main claims and evidence, or the proof in a mathematical paper. The Markdown file shows what the AI added and which gaps remain open.
+An AI-generated paper can spend pages on routine work and rush past the inference the rest depends on. The de-slop procedure uses your background to keep familiar material brief and give those less obvious moves more room. Each explanation points back to the source and shows why the move matters. Gaps stay visible in the Markdown review.
 
 ## Agent guide
 

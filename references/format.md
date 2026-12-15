@@ -1,10 +1,11 @@
 # slop2steps format v0.1
 
-## 3. Map and check the argument
+## 3. De-slop the argument
 
 - Put a reading map near the top. Identify the main claims, the reasoning and evidence that support them, and the relevant source locations. For a report with empirical claims, link its conclusions to the methods and results they rely on. Prioritize what readers need to understand the central claims. Flag unsupported claims, missing citations, and conclusions that go beyond the evidence.
 - For mathematical papers with proofs, make this a proof map with exact source locations for the main theorem or co-main results, the full proof across sections and appendices, and required lemmas. Show dependencies and partial coverage. Prioritize the full proof and required in-paper lemmas before secondary results. Verify the exact external results used and how they apply.
-- Break dense passages into plain-language steps that each clarify one claim, inference, definition, or connection to the evidence. Preserve the claim’s qualifiers. Label AI additions and cite each premise, calculation, verified reference, or definition at its source. Flag unresolved gaps or unverifiable references and propose repairs separately.
+- Choose where to spend the reader’s step budget after mapping the argument. Prioritize moves that a main claim depends on and that are easy to miss at the reader’s level, especially where the source changes assumptions, invokes a theorem without checking its hypotheses, or moves quickly from evidence to a conclusion. Use the reader’s background to keep familiar transitions brief. Preserve enough source links to follow the whole chain.
+- Break the important passages into plain-language steps, one claim, inference, definition, or connection to the evidence at a time. For a consequential move, state what later result relies on it and why it follows. If a paper says “by compactness,” locate the object, check where compactness was established, and explain the specific consequence being used. Preserve the claim’s qualifiers. Label AI additions and cite each premise, calculation, verified reference, or definition at its source. Flag unresolved gaps or unverifiable references and propose repairs separately.
 - Trace premises for circularity and flag any cycle. For mathematical induction, state the base case and permitted hypothesis. At each closing milestone, check the conclusion against the original hypotheses, quantifiers, and parameter ranges. Flag the exact mismatch when the argument assumes more or proves less.
 
 ## 4. Define the format
@@ -19,7 +20,7 @@
 
 ## 5. Present the reading overview in chat
 
-After saving, link the review and summarize the main claims or results, their supporting argument or proof, and any blocking gaps in at most 19 labeled entries (`SUM001`, etc.). Give each entry a nonempty, inclusive `Covers` range in file order. The ranges partition all original steps exactly once. Prefer milestone or section boundaries. List and, where supported, link the essential steps as `Step N — P…-S…`, including relevant flags. Use stable IDs for ranges and link targets.
+After saving, link the review and summarize the main claims or results, their supporting argument or proof, and any blocking gaps in at most 19 labeled entries (`SUM001`, etc.). Give each entry a nonempty, inclusive `Covers` range in file order. The ranges partition all original steps exactly once. Prefer milestone or section boundaries. When a range contains a consequential move the source treats briefly, put it first in the overview entry. List and, where supported, link the essential steps as `Step N — P…-S…`, including relevant flags. Use stable IDs for ranges and link targets.
 
 ## Writing and verification
 

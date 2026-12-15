@@ -2,6 +2,8 @@
 
 A Codex skill for reading long AI-generated papers and reports across subjects. Give it a PDF, LaTeX file, or Markdown source to get a versioned review with short, source-linked steps and flagged gaps.
 
+The **de-slop procedure** adapts the review to what you already know. It keeps familiar material brief and brings consequential assumptions, inferences, and evidence into view. For mathematicians, this means finding the steps a proof depends on, even when the paper gives them only a sentence.
+
 For first-time setup, see [Install](#install).
 
 ## 1. Turn a document into a slop2steps file
@@ -30,6 +32,7 @@ For first-time setup, see [Install](#install).
 | `revise: <change>` | Edit existing content within the scope you specify. |
 
 - Use source links to inspect the evidence for a claim and check any flags that affect the conclusion. In mathematical papers, look for ★ at theorem, lemma, and claim statements and at proof endings.
+- A line like “by compactness” can carry the proof. The review identifies which set is compact, where that was established, and what compactness gives you at that step.
 - Use the `P…-S…` ID when referring to a step across sessions. The number in `Step 12 — P003-S002` shows its current position in the file.
 - Start an edit request with `revise:`, for example `revise: clarify the last inference in P001-S001`. Ordinary suggestions are saved as remarks, so you can discuss a possible correction while keeping the original step in view.
 

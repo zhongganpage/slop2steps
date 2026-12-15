@@ -2,6 +2,39 @@
 
 A Codex skill for reading mathematical papers at your own pace. It turns a PDF, LaTeX file, or Markdown source into a versioned review with a proof map, source-linked steps, and flagged gaps.
 
+For first-time setup, see [Install](#install).
+
+## 1. Turn a paper into a slop2steps file
+
+1. **Give the paper to a senior agent.** Attach the PDF, LaTeX, or Markdown source in Codex and say `$slop2steps Convert this paper.`
+2. **Answer the opening questions.** Choose a short paper ID such as `elliptic-pde`. Tell the agent what you know and what you’re learning. For example, “I know real analysis. I’m new to weak solutions.” You can also name a theorem to prioritize, a section to skip, or a preferred language.
+3. **Choose a step budget.** The agent recommends a level based on your background and the proof. Choose **Standard** (1–200 steps), **Fine** (200–500), **Very fine** (501+), or give a custom maximum.
+4. **Get the review.** The agent saves a versioned Markdown file by default, such as `elliptic-pde-v1.md`, and gives you a brief overview in chat. The overview links to key steps and points out gaps that affect the main result.
+
+## 2. Read the saved file
+
+1. **Open it with a file-editing agent.** Invoke `$slop2steps` on the saved Markdown. In this session, the agent takes the junior reading role.
+2. **Type `go`.** The agent shows the command list before Step 1. Each `go` opens one step and saves it as `read`.
+3. **Talk through the math.** Ask a question, share an observation, or explain where you got stuck. The agent responds and saves your words and its answer together as a remark below the relevant step.
+4. **Continue at your pace.** Type `go` when you’re ready. If you return in a new chat, open the same file and jump to the step ID where you want to resume.
+
+## 3. Commands and reading tips
+
+| Command | What it does |
+|---|---|
+| `go` | Open the first step or advance to the next one. |
+| `overview` | Show the reading overview. |
+| `unfold P001-S001` | Open a specific step. Typing its ID on its own also works. |
+| `unfold SUM001` | Expand an entry in the overview. |
+| `unread` or `unread P001-S001` | Reset the current or named step’s reading marker. |
+| `revise: <change>` | Edit existing content within the scope you specify. |
+
+- Look for ★ at theorem, lemma, and claim statements and at proof endings. Follow source links to check the original passage and follow any flags that affect the result.
+- Use the `P…-S…` ID when referring to a step across sessions. The number in `Step 12 — P003-S002` shows its current position in the file.
+- Start an edit request with `revise:`, for example `revise: clarify the last inference in P001-S001`. Ordinary suggestions are saved as remarks, so you can discuss a possible correction while keeping the original step in view.
+
+See the [user and agent guides](assets/guides.md) and the [format reference](references/format.md) for details.
+
 ## Install
 
 Clone the repository into your personal Codex skills directory. In PowerShell, replace the URL if you are installing from a fork.
@@ -13,10 +46,3 @@ git clone https://github.com/zhongganpage/slop2steps.git (Join-Path $slopSkills 
 ```
 
 This places `SKILL.md` and its supporting directories together under `slop2steps`.
-
-## Use
-
-1. **Convert a paper.** In Codex, invoke `$slop2steps` with a paper. The senior agent asks for a paper ID, your math background, and any additional requirements. Choose a step budget. The default output is a versioned Markdown review plus a brief overview in chat.
-2. **Read the review.** Invoke `$slop2steps` on the saved file. The junior agent opens one step at a time with `go`, tracks which steps you have read, and appends questions and answers as remarks. Use `overview` or `unfold` to navigate. Start a message with `revise:` to request an edit to existing text.
-
-Read the [user and agent guides](assets/guides.md) for the full command list and the [format reference](references/format.md) for the review structure.

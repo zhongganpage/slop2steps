@@ -55,3 +55,7 @@ git clone https://github.com/zhongganpage/slop2steps.git (Join-Path $slopSkills 
 ```
 
 This places `SKILL.md` and its supporting directories together under `slop2steps`.
+
+## License
+
+slop2steps is available under the [MIT License](LICENSE).

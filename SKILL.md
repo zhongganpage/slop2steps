@@ -1,5 +1,6 @@
 ---
 name: slop2steps
+license: MIT
 description: De-slop long AI-generated papers and reports in PDF, LaTeX, or Markdown into standalone study notes you can read from start to finish. Expose hidden reasoning, preserve source references, and use go to read one step at a time and save revision-tagged remarks.
 ---
 

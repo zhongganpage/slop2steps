@@ -15,7 +15,7 @@ For first-time setup, see [Install](#install).
 3. **Choose a step budget.** The agent recommends a level based on your background and the document’s scope and complexity. Choose **Standard** (1–200 steps), **Fine** (200–500), **Very fine** (501+), or give a custom maximum.
 4. **Get the review.** The agent saves a versioned Markdown file by default, such as `climate-policy-v1.md`, and gives you a brief overview in chat. For general documents, it maps the main claims to supporting evidence and flags missing support. For mathematical papers, it maps the proof and its dependencies.
 
-The agent rewrites the document for you. It can bring a definition forward from an appendix, combine repeated explanations, or turn a dense sentence into several steps. It labels its own examples and proposed repairs.
+The agent rewrites the document for you. It can bring a definition forward from an appendix, combine repeated explanations, or turn a dense sentence into several steps. When a symbol reappears many steps later, the agent can remind you what it means in a few words, such as “$u_B$, the average of $u$ over the ball $B$.” It labels its own examples and proposed repairs.
 
 Before delivery, the agent checks that the rewrite preserves the source’s meaning and covers its substantive content. It then reads the numbered steps in order, with links and source excerpts closed, to check that each step gives you what you need to continue.
 

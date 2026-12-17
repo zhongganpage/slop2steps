@@ -13,9 +13,11 @@ For first-time setup, see [Install](#install).
 3. **Choose a step budget.** The agent recommends a level based on your background and the document’s scope and complexity. Choose **Standard** (1–200 steps), **Fine** (200–500), **Very fine** (501+), or give a custom maximum.
 4. **Get the review.** The agent saves a versioned Markdown file by default, such as `climate-policy-v1.md`, and gives you a brief overview in chat. For general documents, it maps the main claims to supporting evidence and flags missing support. For mathematical papers, it maps the proof and its dependencies.
 
+The Markdown review is a standalone file. It includes the excerpts, definitions, and essential data or figure descriptions needed to follow the steps. Its source references let you verify those steps against the original when you have access to it.
+
 ## 2. Read the saved file
 
-1. **Open it with a file-editing agent.** Invoke `$slop2steps` on the saved Markdown. In this session, the agent takes the junior reading role.
+1. **Open it with a file-editing agent.** Invoke `$slop2steps` on the saved Markdown or ask the agent to follow the embedded Agent Guide. In this session, the agent takes the junior reading role.
 2. **Type `go`.** The agent shows the command list before Step 1. Each `go` opens one step and saves it as `read`.
 3. **Talk through what you’re reading.** Ask a question, share an observation, or explain where you got stuck. The agent responds and saves your words and its answer together as a remark below the relevant step.
 4. **Continue at your pace.** Type `go` when you’re ready. If you return in a new chat, open the same file and jump to the step ID where you want to resume.

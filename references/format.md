@@ -2,8 +2,12 @@
 
 ## 3. De-slop the argument
 
+**Make reading linear.** Starting at Step 1, a reader with the stated background should learn the source’s substantive content by moving forward one step at a time. Organize the steps around what the reader needs to know next.
+
 - Put a reading map near the top. Identify the main claims, the reasoning and evidence that support them, and the relevant source locations. For a report with empirical claims, link its conclusions to the methods and results they rely on. Prioritize what readers need to understand the central claims. Flag unsupported claims, missing citations, and conclusions that go beyond the evidence.
 - For mathematical papers with proofs, make this a proof map with exact source locations for the main theorem or co-main results, the full proof across sections and appendices, and required lemmas. Show dependencies and partial coverage. Prioritize the full proof and required in-paper lemmas before secondary results. Verify the exact external results used and how they apply.
+- Introduce each unfamiliar term, symbol, assumption, or method by the time it is needed. Bring a distant definition or appendix lemma forward. When returning from a long argument, briefly recall the goal, the fact just established, and how it helps. Keep reminders short enough to leave one new idea per step.
+- You can state a theorem or claim early as a goal. Make clear what remains to prove. Establish the premises before drawing the inference, or state explicitly that it is conditional. Return to each pending claim to show how it was settled or where a gap remains.
 - Choose where to spend the reader’s step budget after mapping the argument. Prioritize moves that a main claim depends on and that are easy to miss at the reader’s level, especially where the source changes assumptions, invokes a theorem without checking its hypotheses, or moves quickly from evidence to a conclusion. Use the reader’s background to keep familiar transitions brief. Preserve enough source links to follow the whole chain.
 - Break the important passages into plain-language steps, one claim, inference, definition, or connection to the evidence at a time. For a consequential move, state what later result relies on it and why it follows. If a paper says “by compactness,” locate the object, check where compactness was established, and explain the specific consequence being used. Preserve the claim’s qualifiers. Label AI additions and cite each premise, calculation, verified reference, or definition at its source. Flag unresolved gaps or unverifiable references and propose repairs separately.
 - Trace premises for circularity and flag any cycle. For mathematical induction, state the base case and permitted hypothesis. At each closing milestone, check the conclusion against the original hypotheses, quantifiers, and parameter ranges. Flag the exact mismatch when the argument assumes more or proves less.
@@ -11,9 +15,9 @@
 ## 4. Define the format
 
 - **Document.** Use UTF-8 Markdown and `$…$` or `$$…$$` math. Record title, paper ID, conversion and format versions, budget and count, covered scope, and the source file or link. Pin the source with a version or edition when available and a SHA-256 fingerprint for local files. [CommonMark](https://spec.commonmark.org/spec) · [GitHub math syntax](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)
-- **Preserve the input’s content.** Convert the full source unless the reader requests a narrower scope. Keep its claims, assumptions, formulas, proof arguments, data, citations, and qualifications intact while reorganizing them into readable steps. Label AI explanations, flags, or proposed repairs separately from the faithful reading text.
-- **Standalone reading.** Put exact main statements, first-use definitions, hypotheses, formulas, and evidence in the visible Markdown or in a readable section linked inside the note. State the part of any cited result the argument uses, including the conditions needed to apply it. Link equation numbers to their rendered formulas and resolve paper-specific notation. Keep the source excerpts in `Before` for verification.
-- **Passages.** Keep original excerpts or labeled PDF transcriptions in source order, with their steps, any edited reading draft, and its open issues. Use original file and line ranges or the one-based PDF page index plus a precise locator. Include a differing printed page label. For visual evidence, specify the panel, row, or region and include the values, labels, or description the argument uses in the note. Use text or a Markdown table for the essential information and flag any evidence that could not be recovered. [W3C source anchoring model](https://www.w3.org/TR/annotation-model/#selectors)
+- **Rewrite for understanding.** Cover the full source unless the reader requests a narrower scope. Lead with the question a passage answers, move a definition to first use, merge repeated explanations, or express a formula in an equivalent form. Explain any change of notation. Faithful paraphrases and equivalent calculations can go directly in the reading text. Show how you derived a value the source gives in another form. Label new examples, extra reasoning, and proposed repairs so readers can tell what the agent contributed.
+- **Standalone reading.** Give complete statements, hypotheses, formulas, and evidence in the visible numbered steps. State the part of a cited result the argument uses and check its conditions. When a formula matters, show it where it is needed. Keep links, maps, and `Before` excerpts available for navigation and verification. A reader should be able to skip all of them.
+- **Passages.** Keep each original excerpt or labeled PDF transcription with its steps, reading draft, and open issues. When reordering material or combining related passages, cite every contributing location. Use original file and line ranges or the one-based PDF page index plus a precise locator. Include a differing printed page label. For visual evidence, specify the panel, row, or region and include the values, labels, or description the argument uses in the note. Use text or a Markdown table for the essential information and flag any evidence that could not be recovered. [W3C source anchoring model](https://www.w3.org/TR/annotation-model/#selectors)
 - **Steps and IDs.** Give each step a reason, source or premise reference, and `AI` or `human` origin. An edit shows its before-and-after excerpt. A flag records the issue and evidence. A proposed repair stays separate and links to its flag. Use `P001 — Passage title` for level-two headings, `Step 1 — P001-S001 — Edit — Step title` for level-three headings, and `P001-S001-R001 — Remark` for level-four headings. Number review steps from 1 in file order across all passages. Refresh display numbers if an authorized edit changes the order, and keep IDs unique and stable with matching parent prefixes and lowercase step anchors such as `<a name="p001-s001"></a>`. [GitHub Markdown anchors](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#custom-anchors)
 - **Reading status.** Save ``**Reading status** `read` `` under a step when the reader opens it as the current step. A missing field means unread. Keep the marker across sessions and revisions. An explicit `unread` request sets the named or current step to `unread`. Reading status updates affect only that field.
 - **Review and revisions.** Start at revision 1 and `pending`. Change existing text or review status only in response to a message beginning with `revise:`. Readers can use it to mark a step `accepted` or `needs changes`. For substantive edits, keep the ID, record the old wording and reason, increment the revision, and return to `pending`. Mark directly and indirectly affected accepted dependents `needs recheck` and link the triggering revision. Keep earlier Q&A tied to its original revision.
@@ -26,15 +30,19 @@ After saving, link the review and summarize the main claims or results, their su
 
 ## Writing and verification
 
-When the reader leaves the output format unspecified, save one UTF-8 Markdown review as `<paper-id>-v<N>.md`. For a Markdown review, put metadata first, then the two embedded guides, the reading map or proof map, and source-ordered passages. Use the original source version in each locator. Include the source location, current revision, review state, reading status, origin, and reason as labeled fields when they apply. An edit’s `Before` must match its current passage exactly once. Include more context if needed. Replay the edits in order and check the reading draft. For PDF, check reading order and formulas against the rendered original. Flag unreadable symbols and pause dependent edits.
+When the reader leaves the output format unspecified, save one UTF-8 Markdown review as `<paper-id>-v<N>.md`. For a Markdown review, put metadata first, then the two embedded guides, the reading map or proof map, and passages in the order that best explains the argument. Use the original source version in each locator. Include the source location, current revision, review state, reading status, origin, and reason as labeled fields when they apply. An edit’s `Before` must match its current passage exactly once. Include more context if needed. Replay the edits in order and check the reading draft. For PDF, check reading order and formulas against the rendered original. Flag unreadable symbols and pause dependent edits.
 
-For a `revise:` command, increment the step revision on a substantive change to the claim, reasoning, or evidence. Preserve the previous text, revision, and linked remarks. Mark affected accepted dependents `needs recheck`, including indirect dependents. Link them to the triggering revision. Before leaving a written change, reopen the section and verify the stable ID, fields, and remark placement.
+For a `revise:` command, increment the step revision on a substantive change to the claim, reasoning, or evidence. Preserve the previous text, revision, and linked remarks. Mark affected accepted dependents `needs recheck`, including indirect dependents. Link them to the triggering revision. Before leaving a written change, reopen the section and verify the stable ID, fields, and remark placement. Recheck the reading order where prerequisites or their uses changed.
 
 ### Check the review before delivery
 
-1. **Source consistency.** Compare the pinned input with the readable output section by section. Match each substantive source item in scope to a step or a readable in-note reference. Trace each source-attributed claim back to the input. Check exact hypotheses, quantifiers, equations, parameter ranges, data and units, caveats, and citations. Preserve the scope of the proof or argument and label AI commentary so readers can tell whose claim they are reading.
-2. **Standalone reading.** Close all `Before` blocks and use only the Markdown file. From the visible reading path and its internal links, recover the complete main statements and follow each argument’s essential definitions, equations, premises, and evidence. A source locator or a bare equation number should lead to something readable inside the note. Include missing context before treating the review as complete.
+1. **Source consistency.** Check for material changes or loss of information. For each section of the pinned input, locate its substantive claims, reasoning, evidence, qualifications, and citations across the numbered steps. Then trace each claim attributed to the source back to it. Several passages can share one explanation, and one passage can span many steps. Accept new wording, order, and equivalent formulas. Check that hypotheses, quantifiers, parameter ranges, data, units, and the strength of each conclusion retain their meaning. Restore missing substance and flag unresolved discrepancies. Keep any gap in the original argument visible even when supplying a possible solution.
+2. **Standalone reading.** Simulate `go` from Step 1 to the last step without changing reading status. Use only the visible steps in order, with no lookups, jumps, source excerpts, remarks, or help from chat. At each step ask whether the reader can tell what changed, why it follows or remains open, and how it connects to the argument so far. If the reader would need a detour, move the needed material earlier, add a small step, or give a brief reminder. Repeat the check after fixing the sequence.
 3. **Record the results.** In the note, record `Source consistency` and `Standalone reading` as separate check results for the named source version and scope. Identify any unresolved item and its location. Deliver a review as complete after both checks pass.
+
+**Checking meaning.** Suppose the source says “$|a_n| \le C$ for all $n$, with $C$ independent of $n$.” For a real sequence, a faithful rewrite is “A single interval $[-C,C]$ contains every term of the sequence.” Writing “Each term has its own bound” loses the uniformity that a later proof may need.
+
+**Checking order.** If a report gives a success rate in §1 but defines success only in Appendix B, introduce the criterion first. Then identify who was counted, give the rate, and explain what it supports. A link from the rate to the appendix alone fails the reading check.
 
 ## Abbreviated example
 
@@ -54,15 +62,17 @@ This example shows a review passage and the corresponding overview entry in chat
 
 **Reading status** `read`
 
-Replace $x^2>x$ with $x(x-1)>0$. The two forms are equivalent.
+★ Statement — Claim 1. The author claims that every real number $x$ satisfying $x^2>x$ must satisfy $x>1$.
+
+To test this, subtract $x$ from both sides and factor. The hypothesis becomes $x(x-1)>0$. This lets us check which signs the two factors can have.
 
 #### P001-S001-R001 — Remark
 
 **Applies to revision** 1
 
-**Reader** Why are the inequalities equivalent?
+**Reader** Can we just divide by $x$?
 
-**AI** Subtracting $x$ from both sides gives $x^2-x>0$. Factoring $x^2-x$ gives $x(x-1)$.
+**AI** We don’t yet know the sign of $x$. Dividing by a negative number reverses the inequality. Factoring keeps both possibilities in view.
 
 <a name="p001-s002"></a>
 
@@ -70,7 +80,7 @@ Replace $x^2>x$ with $x(x-1)>0$. The two forms are equivalent.
 
 **Revision** 1
 
-The conclusion fails at $x=-1$. The original inequality reads $1>-1$, while the conclusion reads $-1>1$.
+Both factors can be negative. At $x=-1$, the hypothesis holds because $1>-1$, but the conclusion would require $-1>1$. This counterexample disproves Claim 1.
 
 <a name="p001-s003"></a>
 
@@ -78,7 +88,7 @@ The conclusion fails at $x=-1$. The original inequality reads $1>-1$, while the 
 
 **Revision** 1
 
-Replace the conclusion with $x<0$ or $x>1$. The two factors have the same sign exactly on those intervals. This addresses `P001-S002`.
+For $x(x-1)>0$, the factors must have the same sign. Both are negative when $x<0$ and both are positive when $x>1$. The proposed conclusion is therefore $x<0$ or $x>1$. This addresses `P001-S002`.
 ```
 
 This example gives the reader three distinct decisions. They can accept the algebraic rewrite, confirm the counterexample, and assess the proposed repair independently.

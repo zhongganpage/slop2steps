@@ -2,7 +2,9 @@
 
 A Codex skill for reading long AI-generated papers and reports across subjects. Give it a PDF, LaTeX file, or Markdown source to get a versioned review with short, source-linked steps and flagged gaps.
 
-The **de-slop procedure** adapts the review to what you already know. It keeps familiar material brief and brings consequential assumptions, inferences, and evidence into view. For mathematicians, this means finding the steps a proof depends on, even when the paper gives them only a sentence.
+**The goal of de-slopping is linear reading.** Start at Step 1 and keep typing `go`. By the last step, you should understand what the document says, how its argument works, and where gaps remain. You can follow it without hunting through an appendix, jumping between links, or reopening the original.
+
+The agent adapts the steps to what you already know. For mathematicians, that can mean spending several steps on the one sentence that carries a proof and just a few lines on familiar algebra.
 
 For first-time setup, see [Install](#install).
 
@@ -13,7 +15,9 @@ For first-time setup, see [Install](#install).
 3. **Choose a step budget.** The agent recommends a level based on your background and the document’s scope and complexity. Choose **Standard** (1–200 steps), **Fine** (200–500), **Very fine** (501+), or give a custom maximum.
 4. **Get the review.** The agent saves a versioned Markdown file by default, such as `climate-policy-v1.md`, and gives you a brief overview in chat. For general documents, it maps the main claims to supporting evidence and flags missing support. For mathematical papers, it maps the proof and its dependencies.
 
-The Markdown review is a standalone file. Its reading text and internal links carry the statements, equations, and evidence needed to follow the steps. Before delivery, the agent checks that the review preserves the source’s content and that you can follow it with the source excerpts closed.
+The agent rewrites the document for you. It can bring a definition forward from an appendix, combine repeated explanations, or turn a dense sentence into several steps. It labels its own examples and proposed repairs.
+
+Before delivery, the agent checks that the rewrite preserves the source’s meaning and covers its substantive content. It then reads the numbered steps in order, with links and source excerpts closed, to check that each step gives you what you need to continue.
 
 ## 2. Read the saved file
 

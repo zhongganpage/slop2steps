@@ -11,7 +11,7 @@
 
 A Codex skill for reading long AI-generated papers and reports across subjects. Give it a PDF, LaTeX file, or Markdown source to get a versioned review with short, source-linked steps and flagged gaps.
 
-**The goal of de-slopping is linear reading.** Start at Step 1 and keep typing `go`. By the last step, you should understand what the document says, how its argument works, and where gaps remain. You can follow it without hunting through an appendix, jumping between links, or reopening the original.
+**The core strategy of de-slopping is linear reading.** Start at Step 1 and keep typing `go`. By the last step, you should understand what the document says, how its argument works, and where gaps remain. You can follow it without hunting through an appendix, jumping between links, or reopening the original.
 
 The agent adapts the steps to what you already know. For mathematicians, that can mean spending several steps on the one sentence that carries a proof and just a few lines on familiar algebra.
 

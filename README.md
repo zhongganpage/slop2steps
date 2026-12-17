@@ -1,12 +1,19 @@
 # slop2steps
 
+<a href="#install">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/slop2steps-mobile.svg">
+    <img src="assets/slop2steps.svg" width="100%" alt="Try slop2steps. A dense PDF becomes Step 23, the Sobolev Embedding Theorem. The reader highlights a phrase and saves a question about it.">
+  </picture>
+</a>
+
+[Interactive demo](https://zhongganpage.github.io/#home) · [Install the skill](#install)
+
 A Codex skill for reading long AI-generated papers and reports across subjects. Give it a PDF, LaTeX file, or Markdown source to get a versioned review with short, source-linked steps and flagged gaps.
 
 **The goal of de-slopping is linear reading.** Start at Step 1 and keep typing `go`. By the last step, you should understand what the document says, how its argument works, and where gaps remain. You can follow it without hunting through an appendix, jumping between links, or reopening the original.
 
 The agent adapts the steps to what you already know. For mathematicians, that can mean spending several steps on the one sentence that carries a proof and just a few lines on familiar algebra.
-
-For first-time setup, see [Install](#install).
 
 ## 1. Turn a document into a slop2steps file
 

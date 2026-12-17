@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="870" viewBox="0 0 650 870" role="img" aria-labelledby="name description">
+  <title id="name">slop2steps — Linearize your reading experience</title>
+  <desc id="description">A dense paper bursts into Step 23, Sobolev Embedding Theorem. The reader selects “a subsequence” and asks “Why not the whole sequence?” The question is saved as a remark.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2=".83"><stop stop-color="#fafafa"/><stop offset=".62" stop-color="#f5f5f6"/><stop offset="1" stop-color="#e8ebed"/></linearGradient>
+    <radialGradient id="glow" cx=".75" cy=".23" r=".73"><stop stop-color="#fff"/><stop offset=".41" stop-color="#fafafb"/><stop offset="1" stop-color="#fafafb" stop-opacity="0"/></radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="220%"><feGaussianBlur stdDeviation="19"/></filter>
+    <clipPath id="type-mask"><rect class="typed" y="-23" width="296" height="30"/></clipPath>
+    <clipPath id="frame"><rect width="650" height="870" rx="18"/></clipPath>
+  </defs>
+  <style>
+.manuscript text,.manuscript tspan,.math{font-family:"Times New Roman","Liberation Serif",serif}
+.flash text{font-family:"Arial Black","Arial",sans-serif;font-weight:900;font-size:108px;letter-spacing:-5px}
+.label{text-anchor:middle;font-size:24px;font-weight:600;letter-spacing:-.7px;fill:#25252a}
+.flash,.read,.ask,.piece{opacity:0}
+.flight{transform-box:fill-box;transform-origin:center}
+.flash,.read,.ask,.flight,.piece,.cast-shadow,.pdf-label,.select,.input,.typed,.caret,.saved,.top-sheet,.low-sheet{animation-duration:15s;animation-iteration-count:infinite;animation-timing-function:linear}
+.sheet-0{--dx:145px;--dy:325px;--turn:18deg}
+.sheet-1{--dx:-312px;--dy:195px;--turn:-27deg}
+.sheet-2{--dx:364px;--dy:-94px;--turn:26deg}
+.sheet-3{--dx:-153px;--dy:-317px;--turn:-15deg}
+@media (prefers-reduced-motion:no-preference){
+  .flight{animation-name:fly}
+  .top-sheet{animation-name:lift}
+  .low-sheet{animation-name:lower}
+  .piece{animation-name:scatter;animation-delay:var(--lag)}
+  .cast-shadow,.pdf-label{animation-name:paper}
+  .flash{animation-name:burst}
+  .read{animation-name:learn}
+  .ask{animation-name:discuss}
+  .select{animation-name:pick}
+  .input{animation-name:reveal}
+  .typed{animation-name:type}
+  .caret{animation-name:cursor}
+  .saved{animation-name:done}
+}
+@keyframes lift{0%,98%,100%{transform:none}16%{transform:translateY(-12px)}}
+@keyframes lower{0%,98%,100%{transform:none}16%{transform:translateY(8px)}}
+@keyframes paper{0%,16%,100%{opacity:1}18%,97%{opacity:0}}
+@keyframes fly{
+  0%,16%,100%{opacity:1;transform:none}
+  16.45%{opacity:1;transform:scale(.964)}
+  17.5%{opacity:.7}
+  19.5%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--turn)) scale(.73)}
+  20%,97%{opacity:0;transform:translateY(18px) scale(.94)}
+}
+@keyframes scatter{
+  0%,16%,51%,100%{opacity:0;transform:scale(.4)}
+  16.65%,51.65%{opacity:1}
+  20%,55%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--turn)) scale(.72)}
+  20.1%,55.1%{opacity:0;transform:scale(.4)}
+}
+@keyframes burst{
+  0%,16.25%,51.25%,100%{opacity:0;transform:rotate(-18deg) scale(.1)}
+  16.9%,51.9%{opacity:1}
+  17.55%,52.55%{transform:rotate(-7deg) scale(1.11)}
+  18.3%,53.3%{transform:rotate(-9deg) scale(.97)}
+  19.1%,54.1%{transform:rotate(-8deg) scale(1.02)}
+  20.4%,55.4%{opacity:1;transform:rotate(-8deg) scale(1)}
+  21.6%,56.6%{opacity:0;transform:rotate(-4deg) scale(.65)}
+}
+@keyframes learn{
+  0%,21.2%,100%{opacity:0;transform:translateY(12px) scale(.78)}
+  23.2%{opacity:1;transform:translateY(-2px) scale(1.018)}
+  24.5%,51%{opacity:1;transform:none}
+  52.3%{opacity:0;transform:rotate(-3deg) scale(.83)}
+}
+@keyframes discuss{
+  0%,56.2%,100%{opacity:0;transform:translateY(12px) scale(.78)}
+  58.2%{opacity:1;transform:translateY(-2px) scale(1.018)}
+  59.5%,95.3%{opacity:1;transform:none}
+  97.5%{opacity:0;transform:translateY(7px) scale(.96)}
+}
+@keyframes pick{0%,61%{transform:scaleX(0)}66.2%,100%{transform:scaleX(1)}}
+@keyframes reveal{0%,66.4%{opacity:0;transform:translateY(-7px)}68.5%,100%{opacity:1;transform:none}}
+@keyframes type{0%,69%{transform:translateX(-296px)}69%{animation-timing-function:steps(27,end)}81%,100%{transform:none}}
+@keyframes cursor{0%,69%{opacity:1;transform:none}69%{animation-timing-function:steps(27,end)}81%,82%{opacity:1;transform:translateX(296px)}82.1%,100%{opacity:0;transform:translateX(296px)}}
+@keyframes done{0%,82.5%{opacity:0;transform:translateY(4px)}84%,100%{opacity:1;transform:none}}</style>
+  <g clip-path="url(#frame)" font-family="Arial, 'Liberation Sans', sans-serif" fill="#101010">
+    <rect width="650" height="870" fill="url(#base)"/>
+    <rect width="650" height="870" fill="url(#glow)"/>
+    <g transform="translate(325 264)">
+      <g class="manuscript" transform="scale(.82) translate(-330 -310)"><defs><linearGradient id="paper" x1="0" y1="0" x2=".92" y2="1"><stop stop-color="#f9fafb"/><stop offset=".37" stop-color="#fff"/><stop offset=".78" stop-color="#fdfdfd"/><stop offset="1" stop-color="#eceff2"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2=".92" y2="1"><stop stop-color="#dadee3"/><stop offset=".37" stop-color="#f5f7f8"/><stop offset=".78" stop-color="#eef1f3"/><stop offset="1" stop-color="#d1d5dd"/></linearGradient><linearGradient id="middle" x1="0" y1="0" x2=".92" y2="1"><stop stop-color="#dfe2e6"/><stop offset=".37" stop-color="#fff"/><stop offset=".78" stop-color="#f1f3f5"/><stop offset="1" stop-color="#f1f4f7"/></linearGradient><linearGradient id="amber" x1="0" y1="0" x2=".92" y2="1"><stop stop-color="#efac0c"/><stop offset=".37" stop-color="#ffcb18"/><stop offset=".78" stop-color="#ffda3a"/><stop offset="1" stop-color="#fff2a3"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2=".92" y2="1"><stop stop-color="#e6e9ef"/><stop offset=".37" stop-color="#fff"/><stop offset=".78" stop-color="#858d96"/><stop offset="1" stop-color="#f8f8fc"/></linearGradient><linearGradient id="gilding" x1="0" y1="0" x2=".92" y2="1"><stop stop-color="#ffb201"/><stop offset=".37" stop-color="#fff4a9"/><stop offset=".78" stop-color="#f2a500"/><stop offset="1" stop-color="#ffc300"/></linearGradient><filter id="cast" x="-50%" width="200%" y="-100%" height="300%"><feGaussianBlur stdDeviation="16"/></filter><filter id="soft" x="-50%" width="200%" y="-100%" height="300%"><feGaussianBlur stdDeviation="7"/></filter><linearGradient id="light" x1=".05" y1=".06" x2=".93" y2=".44"><stop stop-color="white" stop-opacity="0"/><stop offset=".45" stop-color="white" stop-opacity=".14"/><stop offset=".51" stop-color="white" stop-opacity=".65"/><stop offset=".79" stop-color="white" stop-opacity=".05"/><stop offset="1" stop-color="white" stop-opacity=".39"/></linearGradient><clipPath id="trim"><rect width="420" height="332" rx="5"/></clipPath></defs><g class="cast-shadow"><path d="M38 496L321 351 584 465 418 604Z" fill="#202125" opacity=".15" filter="url(#cast)"/><path d="M63 486L286 439 524 505 403 583Z" fill="#525865" opacity=".14" filter="url(#cast)"/></g><g class="flight sheet-0"><g class="layer low-sheet"><g transform="translate(0 5)"><g transform="matrix(0.82 0.289 -0.53 0.532 237 277)"><rect width="420" height="332" rx="7" fill="url(#edge)" stroke="#8d9298" stroke-width=".72"/></g></g><g transform="matrix(0.82 0.289 -0.53 0.532 237 277)"><rect width="420" height="332" rx="7" fill="url(#glass)" opacity="0.94"/><g fill="#34383e" opacity="0.93"><text x="33" y="42" font-size="18" font-weight="bold">3.   Subcritical convergence</text><path d="M34 53h351" stroke="#626971" stroke-width=".85"/><text x="95" y="133" font-size="19" font-style="italic">uₖ → u    strongly in L²(Ω)</text><text x="24" y="204" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">Restriction to Ω preserves strong convergence. The limit is determined uniquely by</text><text x="24" y="215.8" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">the weak H¹ limit. Interpolation now gives convergence at every subcritical exponent.</text><text x="211" y="259" font-size="19.5" font-style="italic" text-anchor="middle">∫<tspan dy="3" font-size="9.5">Ω</tspan><tspan dy="-3">&#8203;</tspan> |uₖ − u|² dx → 0,     k → ∞</text><path d="M34 283h351" stroke="#626971" stroke-width=".85"/><text x="34" y="301" font-size="11" >§ 2.3      Sobolev spaces and compact embeddings</text><text x="370" y="301" font-size="11" >20</text></g><g clip-path="url(#trim)"><path d="M-50 -120 H420 L506 373H100Z" transform="translate(14 -64)" opacity=".18" fill="#626773" filter="url(#cast)"/></g><rect width="420" height="332" rx="7" fill="url(#light)"/><rect width="420" height="332" rx="7" fill="none" stroke="url(#edge)" stroke-width="1.5"/><path d="M2 2v322q0 6 7 6h404" fill="none" stroke="#fff" stroke-width="2.2" opacity=".95"/></g></g></g><g class="flight sheet-1"><g class="layer mid-sheet"><g transform="translate(0 5)"><g transform="matrix(0.825 0.29 -0.53 0.538 240 205)"><rect width="420" height="332" rx="7" fill="url(#edge)" stroke="#8d9298" stroke-width=".72"/></g></g><g transform="matrix(0.825 0.29 -0.53 0.538 240 205)"><rect width="420" height="332" rx="7" fill="url(#middle)" opacity="0.94"/><g fill="#34383e" opacity="0.94"><text x="33" y="42" font-size="18" font-weight="bold">2.   Uniform translation estimates</text><path d="M34 53h351" stroke="#626971" stroke-width=".85"/><text x="95" y="133" font-size="19" font-style="italic">τₕvₖ(x) = vₖ(x + h)</text><text x="24" y="204" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">The estimate holds first for smooth compactly supported functions and then by density</text><text x="24" y="215.8" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">for every vₖ ∈ H¹(ℝⁿ). Taking the supremum in k yields uniform translation continuity.</text><text x="211" y="259" font-size="19.5" font-style="italic" text-anchor="middle">supₖ ‖τₕvₖ − vₖ‖₂ ≤ M |h|</text><path d="M34 283h351" stroke="#626971" stroke-width=".85"/><text x="34" y="301" font-size="11" >§ 2.3      Sobolev spaces and compact embeddings</text><text x="370" y="301" font-size="11" >19</text></g><g clip-path="url(#trim)"><path d="M-50 -120 H420 L506 373H100Z" transform="translate(14 -64)" opacity=".18" fill="#626773" filter="url(#cast)"/></g><rect width="420" height="332" rx="7" fill="url(#light)"/><rect width="420" height="332" rx="7" fill="none" stroke="url(#edge)" stroke-width="1.5"/><path d="M2 2v322q0 6 7 6h404" fill="none" stroke="#fff" stroke-width="2.2" opacity=".95"/></g></g></g><g class="flight sheet-2"><g class="layer mid-sheet amber-sheet"><g transform="translate(0 5)"><g transform="matrix(0.83 0.293 -0.537 0.538 243 136)"><rect width="420" height="332" rx="7" fill="url(#gilding)" stroke="#dca02b" stroke-width=".72"/></g></g><g transform="matrix(0.83 0.293 -0.537 0.538 243 136)"><rect width="420" height="332" rx="7" fill="url(#amber)" opacity="0.94"/><g fill="#352100" opacity="0.94"><text x="33" y="42" font-size="18" font-weight="bold">1.   Extension to the whole space</text><path d="M34 53h351" stroke="#626971" stroke-width=".85"/><text x="95" y="133" font-size="19" font-style="italic">E  ∶  H¹(Ω) → H¹(ℝⁿ)</text><text x="24" y="204" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">Choose a cutoff equal to one on Ω̄. The extension is bounded and its support lies in a</text><text x="24" y="215.8" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">fixed ball. The product rule gives the following estimate uniformly in the index k.</text><text x="211" y="259" font-size="19.5" font-style="italic" text-anchor="middle">∫<tspan dy="3" font-size="9.5">ℝⁿ</tspan><tspan dy="-3">&#8203;</tspan> ( |∇vₖ|² + |vₖ|² ) dx ≤ M²</text><path d="M34 283h351" stroke="#626971" stroke-width=".85"/><text x="34" y="301" font-size="11" >§ 2.3      Sobolev spaces and compact embeddings</text><text x="370" y="301" font-size="11" >18</text></g><g clip-path="url(#trim)"><path d="M-50 -120 H420 L506 373H100Z" transform="translate(14 -64)" opacity=".2" fill="#996700" filter="url(#cast)"/></g><rect width="420" height="332" rx="7" fill="url(#light)"/><rect width="420" height="332" rx="7" fill="none" stroke="url(#gilding)" stroke-width="1.5"/><path d="M2 2v322q0 6 7 6h404" fill="none" stroke="#fff" stroke-width="2.2" opacity=".95"/></g></g></g><g class="flight sheet-3"><g class="layer top-sheet"><g transform="translate(0 1.9)"><g transform="matrix(0.843 0.292 -0.548 0.553 246 41)"><rect width="420" height="332" rx="2" fill="url(#edge)" stroke="#8d9298" stroke-width=".72"/></g></g><g transform="matrix(0.843 0.292 -0.548 0.553 246 41)"><rect width="420" height="332" rx="2" fill="url(#paper)" opacity="1"/><g fill="#19191e" opacity="0.97"><text x="24" y="22" font-size="14.7" font-weight="bold">2.3   Compact embeddings of Sobolev spaces</text><text x="384" y="22" font-size="11" >17</text><path d="M24 29h372" stroke="#30343a" stroke-width=".75"/><text x="24" y="44" font-size="11.7" font-weight="bold">Theorem 2.7   (Rellich–Kondrachov).</text><text x="211" y="44" font-size="10.2" font-style="italic">Let Ω ⊂ ℝⁿ be a bounded Lipschitz domain,</text><text x="24" y="56" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">n ≥ 3. If (uₖ) is bounded in H¹(Ω), then there is a subsequence converging strongly in</text><text x="24" y="67.8" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">Lᵠ(Ω) for every 1 ≤ q &lt; 2⁎ = 2n/(n − 2). The embedding at the critical exponent is</text><text x="24" y="79.6" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">continuous. More precisely, the Sobolev inequality and the extension theorem give</text><text x="201" y="101" font-size="13.8" text-anchor="middle" font-style="italic">( ∫<tspan dy="3" font-size="9.5">Ω</tspan><tspan dy="-3">&#8203;</tspan> |u|<tspan dy="-5" font-size="9.5">2*</tspan><tspan dy="5">&#8203;</tspan> dx )<tspan dy="-5" font-size="9.5">2/2*</tspan><tspan dy="5">&#8203;</tspan>  ≤  C(n, Ω) ∫<tspan dy="3" font-size="9.5">Ω</tspan><tspan dy="-3">&#8203;</tspan> ( |∇u|² + |u|² ) dx.</text><text x="396" y="101" font-size="10" text-anchor="end">(2.14)</text><text x="24" y="118" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">Proof.  Fix a ball B containing Ω̄. Composing a bounded extension operator with a smooth</text><text x="24" y="129.8" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">cutoff supported in B, set vₖ = Euₖ. Then vₖ = uₖ on Ω and supₖ ‖vₖ‖<tspan dy="3" font-size="9.5">H¹(ℝⁿ)</tspan><tspan dy="-3">&#8203;</tspan> ≤ M &lt; ∞.</text><text x="24" y="141.6" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">For h ∈ ℝⁿ define τₕv(x) = v(x + h). By approximation and the fundamental theorem</text><text x="24" y="153.4" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">of calculus along the line segment from x to x + h, Minkowski’s inequality yields</text><text x="201" y="174" font-size="13.8" text-anchor="middle" font-style="italic">‖τₕvₖ − vₖ‖₂  ≤  ∫₀¹ ‖h · ∇vₖ(· + th)‖₂ dt  ≤  M |h|.</text><text x="396" y="174" font-size="10" text-anchor="end">(2.15)</text><text x="24" y="191" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">The supports are uniformly bounded. The Fréchet–Kolmogorov criterion therefore</text><text x="24" y="202.8" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">gives relative compactness of {vₖ} in L²(ℝⁿ). Passing to a weakly convergent subsequence</text><text x="24" y="214.6" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">in H¹(Ω), we identify the strong limit on Ω with its weak limit u. Consequently,</text><path d="M22 218l84 -.6v12l-84 .5Z" fill="#ffc107" opacity=".88"/><text x="24" y="227" font-size="10.7" font-weight="bold">By compactness,</text><text x="107" y="227" font-size="10.5" >there exists a subsequence, still denoted by (uₖ), such that</text><text x="201" y="246" font-size="13.8" text-anchor="middle" font-style="italic">uₖ ⇀ u   in H¹(Ω),       uₖ → u   in L²(Ω),       uₖ(x) → u(x)   a.e.</text><text x="396" y="246" font-size="10" text-anchor="end">(2.16)</text><text x="24" y="262" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">For 2 &lt; q &lt; 2⁎, choose θ ∈ (0, 1) with 1/q = θ/2 + (1 − θ)/2⁎. Interpolating between</text><text x="24" y="273.8" font-size="10.35" textLength="371" lengthAdjust="spacingAndGlyphs">the two endpoints and applying (2.14) to uₖ − u, we obtain the subcritical convergence</text><text x="201" y="293" font-size="13.8" text-anchor="middle" font-style="italic">‖uₖ − u‖<tspan dy="3" font-size="9.5">q</tspan><tspan dy="-3">&#8203;</tspan>  ≤  (‖uₖ − u‖₂)<tspan dy="-5" font-size="9.5">θ</tspan><tspan dy="5">&#8203;</tspan> (‖uₖ − u‖<tspan dy="3" font-size="9.5">2*</tspan><tspan dy="-3">&#8203;</tspan>)<tspan dy="-5" font-size="9.5">1 − θ</tspan><tspan dy="5">&#8203;</tspan>  →  0.</text><text x="396" y="293" font-size="10" text-anchor="end">(2.17)</text><text x="24" y="312" font-size="10.4" >For 1 ≤ q &lt; 2 the conclusion follows from Hölder’s inequality since |Ω| &lt; ∞.</text><text x="385" y="312" font-size="12" >□</text></g><g clip-path="url(#trim)"></g><rect width="420" height="332" rx="2" fill="none" stroke="url(#edge)" stroke-width="1.5"/><path d="M2 2v322q0 6 7 6h404" fill="none" stroke="#fff" stroke-width="1" opacity=".95"/></g></g></g><g transform="translate(330 308)"><g class="piece" fill="#d79100" style="--dx:315px;--dy:0px;--turn:85.05000000000001deg;--lag:60ms"><text x="-9" y="7" font-size="22" font-style="italic">Ω</text></g><g class="piece" fill="#292b34" style="--dx:-271px;--dy:249px;--turn:-73.17deg;--lag:73ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#f5af00" style="--dx:37px;--dy:-419px;--turn:9.99deg;--lag:86ms"><text x="-9" y="7" font-size="24" font-style="italic">∂</text></g><g class="piece" fill="#737684" style="--dx:207px;--dy:270px;--turn:55.89deg;--lag:99ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#d79100" style="--dx:-387px;--dy:-68px;--turn:-104.49000000000001deg;--lag:112ms"><text x="-9" y="7" font-size="26" font-style="italic">∫</text></g><g class="piece" fill="#292b34" style="--dx:376px;--dy:-239px;--turn:101.52000000000001deg;--lag:125ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#f5af00" style="--dx:-95px;--dy:352px;--turn:-25.650000000000002deg;--lag:68ms"><text x="-9" y="7" font-size="28" font-style="italic">H¹</text></g><g class="piece" fill="#737684" style="--dx:-193px;--dy:-371px;--turn:-52.11000000000001deg;--lag:81ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#d79100" style="--dx:317px;--dy:116px;--turn:85.59deg;--lag:94ms"><text x="-9" y="7" font-size="22" font-style="italic">uₖ</text></g><g class="piece" fill="#292b34" style="--dx:-360px;--dy:149px;--turn:-97.2deg;--lag:107ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#f5af00" style="--dx:188px;--dy:-401px;--turn:50.760000000000005deg;--lag:120ms"><text x="-9" y="7" font-size="24" font-style="italic">θ</text></g><g class="piece" fill="#737684" style="--dx:108px;--dy:345px;--turn:29.160000000000004deg;--lag:63ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#d79100" style="--dx:-359px;--dy:-208px;--turn:-96.93deg;--lag:76ms"><text x="-9" y="7" font-size="26" font-style="italic">∇</text></g><g class="piece" fill="#292b34" style="--dx:326px;--dy:-72px;--turn:88.02000000000001deg;--lag:89ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#f5af00" style="--dx:-223px;--dy:317px;--turn:-60.21deg;--lag:102ms"><text x="-9" y="7" font-size="28" font-style="italic">L²</text></g><g class="piece" fill="#737684" style="--dx:-57px;--dy:-436px;--turn:-15.39deg;--lag:115ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#d79100" style="--dx:275px;--dy:231px;--turn:74.25deg;--lag:128ms"><text x="-9" y="7" font-size="22" font-style="italic">⇀</text></g><g class="piece" fill="#292b34" style="--dx:-412px;--dy:17px;--turn:-111.24000000000001deg;--lag:71ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#f5af00" style="--dx:235px;--dy:-233px;--turn:63.45deg;--lag:84ms"><text x="-9" y="7" font-size="24" font-style="italic">Ω</text></g><g class="piece" fill="#737684" style="--dx:-18px;--dy:384px;--turn:-4.86deg;--lag:97ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#d79100" style="--dx:-280px;--dy:-336px;--turn:-75.60000000000001deg;--lag:110ms"><text x="-9" y="7" font-size="26" font-style="italic">∫</text></g><g class="piece" fill="#292b34" style="--dx:353px;--dy:47px;--turn:95.31deg;--lag:123ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#f5af00" style="--dx:-336px;--dy:234px;--turn:-90.72deg;--lag:66ms"><text x="-9" y="7" font-size="28" font-style="italic">ε</text></g><g class="piece" fill="#737684" style="--dx:72px;--dy:-320px;--turn:19.44deg;--lag:79ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#d79100" style="--dx:189px;--dy:331px;--turn:51.03deg;--lag:92ms"><text x="-9" y="7" font-size="22" font-style="italic">∇</text></g><g class="piece" fill="#292b34" style="--dx:-413px;--dy:-132px;--turn:-111.51deg;--lag:105ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g><g class="piece" fill="#f5af00" style="--dx:320px;--dy:-148px;--turn:86.4deg;--lag:118ms"><text x="-9" y="7" font-size="24" font-style="italic">∫</text></g><g class="piece" fill="#737684" style="--dx:-157px;--dy:375px;--turn:-42.39deg;--lag:61ms"><path d="M-8 -3L9 -4 6 3-7 4Z"/></g></g></g>
+      <text class="pdf-label label" y="276">PDF Math is <tspan font-weight="800">OVERWHELMING!</tspan></text>
+      <g class="read">
+  <rect x="-276" y="-148" width="552" height="309" rx="21" fill="#232737" opacity=".16" filter="url(#blur)"/>
+  <rect x="-293" y="-179" width="586" height="342" rx="12" fill="#fff" stroke="#e1e3e6" stroke-width="1.5"/>
+  <rect x="-253" y="-143" width="98" height="36" rx="5" fill="#ffca24"/>
+  <text x="-204" y="-118" text-anchor="middle" font-size="20" font-weight="700">Step 23</text>
+  <text x="-253" y="-57" font-size="34" font-weight="700" letter-spacing="-1" textLength="464" lengthAdjust="spacingAndGlyphs">Sobolev Embedding Theorem</text>
+        <g transform="translate(0 7)" text-anchor="middle" font-size="42" class="math" font-style="italic">
+          <text x="-126">H¹(Ω)</text><text x="126">L²(Ω)</text>
+          <text y="-23" font-size="20" font-style="normal">compact</text>
+          <path d="M-42-13a6 6 0 1 0 0 12H53m-9-9 9 9-9 9" stroke="#191919" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+  <g transform="translate(-253 62)" font-size="23" letter-spacing="-.42" fill="#292a2e">
+    <text textLength="360" lengthAdjust="spacingAndGlyphs">On a bounded Lipschitz domain Ω,</text>
+    <text y="32" textLength="416" lengthAdjust="spacingAndGlyphs">every sequence bounded in H¹(Ω) has</text>
+    
+    <text y="64" textLength="157" lengthAdjust="spacingAndGlyphs">a subsequence</text>
+    <text x="164" y="64" textLength="335" lengthAdjust="spacingAndGlyphs">that converges strongly in L²(Ω).</text>
+  </g>
+        <text class="label" y="220">Easy Step-by-step Reading Experience</text>
+      </g>
+      <g class="ask">
+  <rect x="-276" y="-148" width="552" height="309" rx="21" fill="#232737" opacity=".16" filter="url(#blur)"/>
+  <rect x="-293" y="-179" width="586" height="342" rx="12" fill="#fff" stroke="#e1e3e6" stroke-width="1.5"/>
+  <rect x="-253" y="-143" width="98" height="36" rx="5" fill="#ffca24"/>
+  <text x="-204" y="-118" text-anchor="middle" font-size="20" font-weight="700">Step 23</text>
+  <text x="-253" y="-57" font-size="34" font-weight="700" letter-spacing="-1" textLength="464" lengthAdjust="spacingAndGlyphs">Sobolev Embedding Theorem</text>
+  <g transform="translate(-253 -9)" font-size="23" letter-spacing="-.42" fill="#292a2e">
+    <text textLength="360" lengthAdjust="spacingAndGlyphs">On a bounded Lipschitz domain Ω,</text>
+    <text y="32" textLength="416" lengthAdjust="spacingAndGlyphs">every sequence bounded in H¹(Ω) has</text>
+    <g transform="translate(-3 40)"><g class="select"><rect width="163" height="31" rx="2" fill="#b6d8ff"/><path d="M163 0v31" stroke="#3482d5" stroke-width="2"/></g></g>
+    <text y="64" textLength="157" lengthAdjust="spacingAndGlyphs">a subsequence</text>
+    <text x="164" y="64" textLength="335" lengthAdjust="spacingAndGlyphs">that converges strongly in L²(Ω).</text>
+  </g>
+        <g class="input">
+          <rect x="-253" y="79" width="506" height="57" rx="12" fill="#fff" stroke="#d3d7dc" stroke-width="1.7"/>
+          <g transform="translate(-236 94) scale(1.15)" fill="#ffda69" stroke="#26272b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 4h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-7l-6 4v-4a3 3 0 0 1-2-3V7a3 3 0 0 1 3-3Z"/>
+            <path d="M9.7 9a2.4 2.4 0 1 1 3.9 1.75c-1.2.8-1.6 1-1.6 1.85M12 15h.01" fill="none"/>
+          </g>
+          <g transform="translate(-194 115)">
+            <text clip-path="url(#type-mask)" font-size="22" textLength="294" lengthAdjust="spacingAndGlyphs">Why not the whole sequence?</text>
+            <path class="caret" d="M1-19v23" stroke="#202124" stroke-width="2"/>
+          </g>
+          <g class="saved" fill="#24734f">
+            <text x="155" y="113" font-size="17" font-weight="600">Saved!</text>
+            <path d="m217 107 5 5 10-11" fill="none" stroke="#24734f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </g>
+        <text class="label" y="220">Automatic remark of discussions</text>
+      </g>
+      <g class="flash"><g transform="translate(-270 -170)"><defs>
+                <pattern id="comic-ink" width="8" height="8" patternUnits="userSpaceOnUse">
+                  <circle cx="2" cy="2" r="1.5" fill="#bf400a"/>
+                  <circle cx="6" cy="6" r="1.5" fill="#bf400a"/>
+                </pattern>
+                <path id="comic-star" d="M72 149 19 104 123 118 74 48 182 94 174 36 245 82 300 12 316 81 440 25 404 101 506 78 467 137 535 152 451 191 515 254 400 229 407 302 326 250 284 324 240 253 130 307 149 248 34 268 91 205 8 192Z"/>
+              </defs>
+              <g class="comic-drawing">
+              <g stroke="#141213" stroke-linejoin="round">
+                <use href="#comic-star" transform="translate(1 8)" fill="#141213" stroke-width="6"/>
+                <use href="#comic-star" fill="#ffac03" stroke-width="5.5"/>
+                <use href="#comic-star" fill="url(#comic-ink)" stroke="none"/>
+                <path d="M121 140 80 123 160 131 126 89 199 116 193 72 251 107 289 55 299 111 391 64 362 123 461 107 423 152 485 160 403 184 463 222 358 205 377 259 318 220 284 280 253 221 169 272 194 216 95 238 134 197 59 181Z" fill="#ffe455" stroke="none"/>
+                <g fill="#ffbe05" stroke-width="3.6">
+                  <path d="m69 88-45-32 25-3-29-31 51 27-24 5Z"/>
+                  <path d="m469 64 25-41 2 21 31-15-34 35-1-16Z"/>
+                  <path d="m74 281-27 37-1-22-25 8 31-25-1 17Z"/>
+                  <path d="m452 251 49 31-24 2 29 33-53-31 23-3Z"/>
+                </g>
+              </g>
+              <g transform="translate(27 0) skewX(-9)" text-anchor="middle" stroke-linejoin="round" paint-order="stroke fill" stroke="#121212">
+                <text x="272" y="216" textLength="387" lengthAdjust="spacingAndGlyphs" fill="#121212" stroke-width="14">BOOM!</text>
+                <text x="270" y="209" textLength="387" lengthAdjust="spacingAndGlyphs" fill="white" stroke-width="11">BOOM!</text>
+              </g>
+              </g></g></g>
+    </g>
+    <defs><path id="glyphs" d="M252 -7Q184 -7 121 10Q58 26 21 52L67 153Q103 129 154 114Q204 99 256 99Q315 99 339 114Q363 130 363 156Q363 177 346 188Q328 199 299 205Q269 211 234 216Q199 221 164 230Q129 239 99 255Q70 272 52 301Q35 329 35 375Q35 423 62 460Q90 498 144 521Q199 543 278 543Q333 543 388 531Q444 519 481 496L435 395Q397 418 357 428Q317 437 279 437Q222 437 197 420Q172 404 172 380Q172 358 190 346Q208 335 237 328Q266 322 301 317Q336 312 371 303Q406 294 436 278Q465 261 483 233Q500 205 500 159Q500 112 472 74Q444 36 389 15Q333 -7 252 -7Z"/><path id="glyphl" d="M75 0L75 742L221 742L221 0Z"/><path id="glypho" d="M326 -7Q241 -7 175 28Q110 64 72 126Q34 188 34 268Q34 349 72 411Q110 473 175 508Q241 543 326 543Q411 543 477 508Q543 473 580 411Q618 349 618 268Q618 188 580 126Q543 64 477 28Q410 -7 326 -7ZM326 110Q367 110 400 129Q432 148 451 184Q470 220 470 268Q470 318 451 353Q432 388 400 407Q367 426 326 426Q285 426 252 407Q220 388 201 353Q182 318 182 268Q182 220 201 184Q220 148 252 129Q285 110 326 110Z"/><path id="glyphp" d="M392 -7Q323 -7 272 24Q221 55 193 116Q166 177 166 268Q166 360 192 421Q219 482 269 513Q320 543 392 543Q466 543 525 509Q585 475 620 413Q655 351 655 268Q655 184 620 122Q585 61 525 27Q466 -7 392 -7ZM75 -194L75 536L215 536L215 418L211 267L221 116L221 -194ZM363 110Q404 110 436 129Q469 148 488 184Q507 219 507 268Q507 317 488 352Q469 388 436 407Q404 426 363 426Q322 426 290 407Q257 388 238 352Q219 317 219 268Q219 219 238 184Q257 148 290 129Q322 110 363 110Z"/><path id="glyph2" d="M34 0L34 96L306 357Q339 388 355 412Q371 435 376 455Q382 475 382 493Q382 537 352 562Q322 587 264 587Q217 587 179 569Q141 551 115 515L3 581Q42 641 112 676Q182 711 278 711Q354 711 412 686Q470 661 502 616Q534 570 534 507Q534 473 525 440Q516 407 491 370Q466 333 417 287L187 67L159 122L559 122L559 0Z"/><path id="glypht" d="M289 -7Q196 -7 145 40Q94 87 94 179L94 655L240 655L240 182Q240 146 258 126Q277 107 309 107Q347 107 374 128L413 26Q390 9 357 1Q324 -7 289 -7ZM9 426L9 536L376 536L376 426Z"/><path id="glyphe" d="M337 -7Q246 -7 178 28Q110 64 72 127Q34 189 34 268Q34 349 71 411Q107 473 172 508Q236 543 317 543Q394 543 457 510Q520 477 557 416Q594 354 594 268Q594 260 593 250Q592 240 592 232L152 232L152 312L514 312L458 287Q459 331 441 365Q422 399 391 418Q360 437 318 437Q276 437 244 418Q212 399 194 365Q177 331 177 286L177 263Q177 216 197 180Q218 144 254 125Q291 106 341 106Q384 106 418 120Q451 133 479 161L557 79Q519 37 464 15Q409 -7 337 -7Z"/></defs><g aria-label="slop2steps" fill="#0e0e10" transform="translate(117 654) scale(0.082207 -.084)"><use href="#glyphs" x="0"/><use href="#glyphl" x="483"/><use href="#glypho" x="715"/><use href="#glyphp" x="1302"/><use href="#glyph2" x="1926" fill="#f8b800"/><use href="#glyphs" x="2471"/><use href="#glypht" x="2954"/><use href="#glyphe" x="3321"/><use href="#glyphp" x="3884"/><use href="#glyphs" x="4508"/></g>
+    <text x="325" y="713" text-anchor="middle" fill="#242428" font-size="25" letter-spacing="-.5" textLength="358" lengthAdjust="spacingAndGlyphs">Linearize your reading experience</text>
+    <rect x="202" y="760" width="246" height="68" rx="34" fill="#ffc107"/>
+    <text x="310" y="803" text-anchor="middle" fill="#15130c" font-size="26" letter-spacing="-.4" font-weight="700">try this skill</text>
+    <path d="m405 787 7 7-7 7" fill="none" stroke="#15130c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

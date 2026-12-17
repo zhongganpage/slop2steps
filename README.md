@@ -3,7 +3,7 @@
 <a href="#install">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/slop2steps-mobile.svg">
-    <img src="assets/slop2steps.svg" width="100%" alt="Try slop2steps. A dense PDF becomes Step 23, the Sobolev Embedding Theorem. The reader highlights a phrase and saves a question about it.">
+    <img src="assets/slop2steps.svg" width="100%" alt="Install slop2steps. A dense PDF becomes Step 23, the Sobolev Embedding Theorem. The reader highlights a phrase and saves a question about it.">
   </picture>
 </a>
 

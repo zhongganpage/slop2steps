@@ -13,7 +13,7 @@ For first-time setup, see [Install](#install).
 3. **Choose a step budget.** The agent recommends a level based on your background and the document’s scope and complexity. Choose **Standard** (1–200 steps), **Fine** (200–500), **Very fine** (501+), or give a custom maximum.
 4. **Get the review.** The agent saves a versioned Markdown file by default, such as `climate-policy-v1.md`, and gives you a brief overview in chat. For general documents, it maps the main claims to supporting evidence and flags missing support. For mathematical papers, it maps the proof and its dependencies.
 
-The Markdown review is a standalone file. It includes the excerpts, definitions, and essential data or figure descriptions needed to follow the steps. Its source references let you verify those steps against the original when you have access to it.
+The Markdown review is a standalone file. Its reading text and internal links carry the statements, equations, and evidence needed to follow the steps. Before delivery, the agent checks that the review preserves the source’s content and that you can follow it with the source excerpts closed.
 
 ## 2. Read the saved file
 

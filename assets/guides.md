@@ -1,6 +1,6 @@
 ## Getting started
 
-Open this Markdown file on its own. It includes the context you need to read and discuss the steps. Source links are there so you can verify the original when you have access.
+Open this Markdown file on its own. The reading text and its internal links give you the statements, formulas, and context you need. The `Before` blocks preserve the source excerpts for verification.
 
 1. **Give your document to a senior agent.** Send it the PDF, LaTeX, or Markdown source and the slop2steps conversion checklist. Give it a paper ID and tell it which of the document’s topics you know well and which are new to you. The agent will suggest a few relevant areas to help you answer. Mention any additional requirements, such as a claim, theorem, or section to prioritize. The agent recommends a step budget for you to confirm or change. It then converts the document and gives you an overview in chat.
 2. **Read with a junior agent.** Give a file-editing junior agent the saved Markdown and type `go`. The first `go` unfolds the first step. Each `go` after that unfolds the next step. Each step shows its reading-order number first, then its stable ID, as in `Step 1 — P001-S001`. You can jump directly to a step by ID. The agent saves each step you open as `read`. To reset a step, type `unread P001-S001` or just `unread` for the current step.

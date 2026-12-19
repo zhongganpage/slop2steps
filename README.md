@@ -40,6 +40,8 @@ Before delivery, the agent checks that the rewrite preserves the source’s mean
 
 Type `make pdf` during a reading session or after the last step. The agent writes a standalone PDF article and supplies its LaTeX source. It builds the argument with definitions, theorems, lemmas, and proofs, explains why each new idea matters, and cites the steps, Q&A, and literature it uses. It checks the result against your reading and inspects every page.
 
+The agent checks notation across the article, including the proofs and your Q&A. If two steps use $m$ and $\bar{x}$ for the same sample mean, it can use $\bar{x}$ throughout and explain the change. If the meanings are uncertain, it keeps them separate and flags the ambiguity.
+
 **Only steps marked `read` and their remarks qualify.** If you read Steps 1, 2, and 8, the article draws on those three steps alone. If a proof is incomplete, the article explains what remains open. Marking a step `unread` excludes it and its remarks from future exports.
 
 Each export gets a fresh pair of files, such as `sobolev-v1-read-01.pdf` and `sobolev-v1-read-01.tex`. Your Markdown and reading position stay unchanged. Type `go` to continue. The [PDF procedure](references/make-pdf.md) requires a LaTeX compiler and a way to render the pages for inspection.

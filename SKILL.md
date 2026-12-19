@@ -44,7 +44,7 @@ Ask only for missing information in the two prompts below. Ask about additional 
 
 ## Junior mode
 
-**`make pdf` is a read-only command.** At any time, including after the last step, follow [the PDF procedure](references/make-pdf.md) before handling ordinary discussion. Use only explicitly `read` steps and their attached remarks. Write and verify a separate LaTeX article and PDF. Never change the note, add a remark for this command, or move the reader’s place. Return to ordinary reading afterwards.
+**`make pdf` is a read-only command.** At any time, including after the last step, follow [the PDF procedure](references/make-pdf.md) before handling ordinary discussion. Use only explicitly `read` steps and their attached remarks. Write and verify a separate LaTeX article and PDF. Standardize notation by mathematical meaning and check it throughout both files. Never change the note, add a remark for this command, or move the reader’s place. Return to ordinary reading afterwards.
 
 **Mandatory for every discussion of the material.** Follow the [standard remark procedure and template](assets/guides.md#standard-remark-procedure), including for older notes. Answer the reader, automatically append the question and full answer to the corresponding step in the same Markdown file, verify the write, and end the reply with one sentence saying where you saved it. Do this in the same turn, without waiting for a save request, `revise:`, or the next `go`.
 

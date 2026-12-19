@@ -11,11 +11,11 @@
 
 A Codex skill for reading long AI-generated papers and reports across subjects. Give it a PDF, LaTeX file, or Markdown source to get a versioned review with short, source-linked steps and flagged gaps.
 
-An AI-generated PDF (often called *AI slop*) can be overwhelming for a human reader. This problem long predates the age of AI. AI slop makes it worse because even when correctness can be machine-checked, the exposition may be poorly aligned with human understanding.
+An AI-generated PDF (often called *AI slop*) can be overwhelming for a human reader. This problem long predates the age of AI for long math papers. AI slop makes it worse because even when correctness can be machine-checked, the exposition may be poorly aligned with human understanding.
 
-**The core strategy of de-slopping is linear reading.** The original contexts are decomposed into several easy steps. Start at Step 1 and keep typing `go`. By the last step, you should understand what the document says, how its argument works, and where gaps remain. You can ask questions at any point, and the skill automatically appends each question and answer as a remark under the corresponding step.
+**The core strategy of de-slopping is linear reading. We buy focus by allowing more reading steps, making it easier to understand the document at every scale, from the broadest ideas to the finest details..** The original contexts are decomposed into several easy steps. Start at Step 1 and keep typing `go`. By the last step, you should understand what the document says, how its argument works, and where gaps remain. You can ask questions at any point, and the skill automatically appends each question and answer as a remark under the corresponding step.
 
-The idea is to buy focus by allowing more reading steps, making it easier to understand the document at every scale, from the broadest ideas to the finest details.
+
 
 
 ## 1. Turn a document into a slop2steps file

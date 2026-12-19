@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="name description">
   <title id="name">slop2steps — Linearize your reading experience</title>
-  <desc id="description">A dense paper bursts into Step 23, Sobolev Embedding Theorem. The reader selects “a subsequence” and asks “Why not the whole sequence?” The question is saved as a remark.</desc>
+  <desc id="description">A dense paper bursts into Step 23, Sobolev Embedding Theorem. The reader selects “a subsequence” and asks “Why not the whole sequence?” The agent automatically saves the question and answer as a remark under Step 23 and confirms the location.</desc>
   <defs>
     <linearGradient id="base" x1="0" y1="0" x2="1" y2=".83"><stop stop-color="#fafafa"/><stop offset=".62" stop-color="#f5f5f6"/><stop offset="1" stop-color="#e8ebed"/></linearGradient>
     <radialGradient id="glow" cx=".75" cy=".23" r=".73"><stop stop-color="#fff"/><stop offset=".41" stop-color="#fafafb"/><stop offset="1" stop-color="#fafafb" stop-opacity="0"/></radialGradient>
@@ -130,7 +130,7 @@
             <path d="m217 107 5 5 10-11" fill="none" stroke="#24734f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
           </g>
         </g>
-        <text class="label" y="220">Automatic remark of discussions</text>
+        <text class="label" y="220">Q&amp;A saved automatically under Step 23</text>
       </g>
       <g class="flash"><g transform="translate(-270 -170)"><defs>
                 <pattern id="comic-ink" width="8" height="8" patternUnits="userSpaceOnUse">

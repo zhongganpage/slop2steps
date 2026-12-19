@@ -3,7 +3,7 @@
 <a href="#install">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/slop2steps-mobile.svg">
-    <img src="assets/slop2steps.svg" width="100%" alt="Install slop2steps. A dense PDF becomes Step 23, the Sobolev Embedding Theorem. The reader highlights a phrase and saves a question about it.">
+    <img src="assets/slop2steps.svg" width="100%" alt="Install slop2steps. A dense PDF becomes Step 23, the Sobolev Embedding Theorem. The agent automatically saves the question and answer under Step 23.">
   </picture>
 </a>
 
@@ -33,8 +33,28 @@ Before delivery, the agent checks that the rewrite preserves the source’s mean
 
 1. **Open it with a file-editing agent.** Invoke `$slop2steps` on the saved Markdown or ask the agent to follow the embedded Agent Guide. In this session, the agent takes the junior reading role.
 2. **Type `go`.** The agent shows the command list before Step 1. Each `go` opens one step and saves it as `read`.
-3. **Talk through what you’re reading.** Ask a question, share an observation, or explain where you got stuck. The agent responds and saves your words and its answer together as a remark below the relevant step.
+3. **Ask a question. The agent saves both sides automatically.** Each question and answer becomes a new remark under the corresponding step in the same Markdown file. This includes follow-ups, observations, and corrections. You can refer to an earlier step without losing your place.
 4. **Continue at your pace.** Type `go` when you’re ready. If you return in a new chat, open the same file and jump to the step ID where you want to resume.
+
+### How to find a saved answer
+
+**No save command is needed.** For example, if you ask about the subsequence in Step 23 of the demo, the agent appends a remark like this under that step.
+
+```markdown
+#### P004-S003-R002 — Remark
+
+**Applies to revision** 1
+
+**Reader** Why not the whole sequence?
+
+**AI** Consider the constant functions 0 and 1 in alternating order. The sequence is bounded in $H^1$, but its even and odd terms have different limits in $L^2$. Each of those subsequences converges.
+```
+
+The agent reopens the file to verify the remark, then ends its answer with one sentence.
+
+> Saved your question and my answer in `sobolev-v1.md` under Step 23 — `P004-S003` as `P004-S003-R002`.
+
+Search the file for `P004-S003-R002` to find that exchange. If the agent cannot write or verify the remark, it must tell you and show the proposed remark in chat. The [standard procedure and Markdown template](assets/guides.md#standard-remark-procedure) travel with each new note.
 
 ## 3. Commands and reading tips
 

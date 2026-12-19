@@ -23,7 +23,7 @@
 - **Reading status.** Save ``**Reading status** `read` `` under a step when the reader opens it as the current step. A missing field means unread. Keep the marker across sessions and revisions. An explicit `unread` request sets the named or current step to `unread`. Reading status updates affect only that field.
 - **Review and revisions.** Start at revision 1 and `pending`. Change existing text or review status only in response to a message beginning with `revise:`. Readers can use it to mark a step `accepted` or `needs changes`. For substantive edits, keep the ID, record the old wording and reason, increment the revision, and return to `pending`. Mark directly and indirectly affected accepted dependents `needs recheck` and link the triggering revision. Keep earlier Q&A tied to its original revision.
 - **Milestones and gaps.** When a proof is present, use paired ★ Statement and ★ End of proof markers with the same result label for each covered theorem, lemma, and proven claim. Place them immediately before the statement and after the final inference. Flag omitted or unconverted proofs when the source claims a proof. At each proof ending, list blocking flag IDs, including inherited gaps. Link flags to affected results and preserve the original flag when recording a resolution.
-- **Remarks.** When the reader talks through the material, read the relevant step, check the source or premises as needed, and answer the point they made. Append their words and your answer together under that step with `Reader`, `AI`, and `Applies to revision` labels. Include observations, tentative reasoning, questions, and corrections. For feedback on an overview as a whole, use its first essential step. State where the exchange was saved and let the reader set the pace. Opening a full step updates its reading marker. Overview requests and other navigation that leaves the current step in place are read-only.
+- **Automatic remarks.** Follow the [standard remark procedure and template](../assets/guides.md#standard-remark-procedure) for every reading exchange. Append the reader’s exact words and the full answer together in the same file, under the corresponding step, before finishing the reply. Give each follow-up its own remark ID. Verify the saved exchange and end the reply with its location. Navigation alone creates no remark. Opening a full step updates its reading marker.
 
 ## 5. Present the reading overview in chat
 
@@ -93,6 +93,10 @@ For $x(x-1)>0$, the factors must have the same sign. Both are negative when $x<0
 ```
 
 This example gives the reader three distinct decisions. They can accept the algebraic rewrite, confirm the counterexample, and assess the proposed repair independently.
+
+After saving and verifying the exchange in Step 1, the agent ends its answer in chat with this sentence.
+
+> Saved your question and my answer in `paper-v1.md` under Step 1 — `P001-S001` as `P001-S001-R001`.
 
 The agent’s chat overview can cover all three steps in one entry.
 

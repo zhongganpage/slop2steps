@@ -6,6 +6,7 @@ Start at Step 1 and read straight through. Each step builds on what you already 
 2. **Read with a junior agent.** Give a file-editing junior agent the saved Markdown and type `go`. The first `go` unfolds the first step. Each `go` after that unfolds the next step. Each step shows its reading-order number first, then its stable ID, as in `Step 1 — P001-S001`. You can jump directly to a step by ID. The agent saves each step you open as `read`. To reset a step, type `unread P001-S001` or just `unread` for the current step.
 3. **Ask a question. The agent saves both sides automatically.** Ask, think aloud, or follow up. The agent appends your words and its answer as a new remark under the step you mean. It verifies the save and tells you exactly where to find it. Type `go` when you are ready to move on.
 4. **Use `revise:` to change the note itself.** For example, type `revise: clarify the last inference in P001-S001`. A suggestion without that prefix is saved as a remark.
+5. **Take a reading break or finish with `make pdf`.** Get a standalone article and its LaTeX source using only the steps marked `read` and their Q&A. The note and your place stay unchanged. Type `go` to carry on.
 
 ### Commands
 
@@ -14,6 +15,7 @@ Start at Step 1 and read straight through. Each step builds on what you already 
 - `unfold P001-S001` — Open a specific step. You can also type its ID on its own.
 - `unfold SUM001` — Expand an entry from the overview.
 - `unread` or `unread P001-S001` — Mark the current or named step as unread.
+- `make pdf` — Turn the steps marked `read` and their remarks into a separate PDF article.
 - `revise: <change>` — Edit the existing note within the scope you specify.
 
 **No save command is needed.** Each answer ends with the filename, step number, step ID, and remark ID. Search the note for the remark ID to find the exchange. If the agent cannot save or verify the remark, it must say so.
@@ -28,7 +30,7 @@ An AI-generated paper can spend pages on routine work and rush past the inferenc
 
 ### Standard remark procedure
 
-**Every reading question and follow-up must be answered and saved automatically in this Markdown file in the same turn.** Apply the same procedure to observations, tentative reasoning, corrections, and suggestions. No save command or `revise:` prefix is needed. Navigation alone creates no remark.
+**Every reading question and follow-up must be answered and saved automatically in this Markdown file in the same turn.** Apply the same procedure to observations, tentative reasoning, corrections, and suggestions. No save command or `revise:` prefix is needed. Navigation and `make pdf` create no remarks.
 
 1. **Find the step.** Use the step the reader names or clearly refers to. Otherwise use the current step. For feedback on a whole overview entry, use its first essential step. If the target is unclear, ask which step. Keep the reader’s place.
 2. **Answer and append.** Prepare a direct answer. Reopen the target step and append the reader’s words and your full answer together at the end of that step, after any existing remarks and before the next step’s anchor or passage. Use the template below. For separate questions about different steps, save each pair under its own step. Leave existing text, revisions, progress, and prior remarks intact.
@@ -52,6 +54,16 @@ Use the step’s stable ID and the next unused remark number for that step, star
 Use this final sentence in chat, adapting it to the exchange.
 
 > Saved your question and my answer in `{filename}` under Step {number} — `{step-id}` as `{remark-id}`.
+
+### Making a PDF with `make pdf`
+
+Treat `make pdf` at any stage as a separate, read-only command. Remember the current step and record the note’s byte hash. Do not append a remark, change the file, or advance the session, even if the export fails.
+
+1. **Select.** Use only current steps explicitly marked `read` and remarks attached to them, including any steps reached by a jump. Exclude unmarked, ambiguous, and `unread` steps and their remarks. Ignore maps, folded source excerpts, history, and outside material. Remove references and previews that would reveal excluded content. If nothing qualifies, report that and create no article.
+2. **Write.** Compose a standalone LaTeX article with numbered definitions, theorems, lemmas, and proofs where justified. Before each new idea say briefly what you will do and what it enables. Reorganize and elaborate from the selected premises. Explain notation, integrate Q&A, and identify gaps or conditional conclusions honestly.
+3. **Cite.** Use precise literature and source locators available in the selected text. Cite the step numbers, stable IDs, and revisions, and the full IDs and revision tags of remarks used. Use internal cross-references. Mark missing citation details without guessing.
+4. **Verify.** Compile with shell escape disabled until references settle. Check the article against the eligible steps and remarks in both directions, including all citations, formulas, and claims. Check the log, text, fonts, and links. Render and visually inspect every page for legibility, spacing, clipping, breaks, and missing symbols. Fix and recheck. If the note’s hash changed, repeat the selection and checks on the current version.
+5. **Return.** Save a separate PDF and matching LaTeX source beside the note using the first unused `<note-stem>-read-01` pair, incrementing the suffix as needed. Link the files and report coverage, checks, and any limitations in chat. Keep the current step unchanged. Resume ordinary reading on the next request.
 
 ### Reading and editing
 

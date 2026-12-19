@@ -36,6 +36,14 @@ Before delivery, the agent checks that the rewrite preserves the source’s mean
 3. **Ask a question. The agent saves both sides automatically.** Each question and answer becomes a new remark under the corresponding step in the same Markdown file. This includes follow-ups, observations, and corrections. You can refer to an earlier step without losing your place.
 4. **Continue at your pace.** Type `go` when you’re ready. If you return in a new chat, open the same file and jump to the step ID where you want to resume.
 
+### Make an article from what you’ve read
+
+Type `make pdf` during a reading session or after the last step. The agent writes a standalone PDF article and supplies its LaTeX source. It builds the argument with definitions, theorems, lemmas, and proofs, explains why each new idea matters, and cites the steps, Q&A, and literature it uses. It checks the result against your reading and inspects every page.
+
+**Only steps marked `read` and their remarks qualify.** If you read Steps 1, 2, and 8, the article draws on those three steps alone. If a proof is incomplete, the article explains what remains open. Marking a step `unread` excludes it and its remarks from future exports.
+
+Each export gets a fresh pair of files, such as `sobolev-v1-read-01.pdf` and `sobolev-v1-read-01.tex`. Your Markdown and reading position stay unchanged. Type `go` to continue. The [PDF procedure](references/make-pdf.md) requires a LaTeX compiler and a way to render the pages for inspection.
+
 ### How to find a saved answer
 
 **No save command is needed.** For example, if you ask about the subsequence in Step 23 of the demo, the agent appends a remark like this under that step.
@@ -65,6 +73,7 @@ Search the file for `P004-S003-R002` to find that exchange. If the agent cannot 
 | `unfold P001-S001` | Open a specific step. Typing its ID on its own also works. |
 | `unfold SUM001` | Expand an entry in the overview. |
 | `unread` or `unread P001-S001` | Reset the current or named step’s reading marker. |
+| `make pdf` | Write a PDF article from read steps and their Q&A without changing your place. |
 | `revise: <change>` | Edit existing content within the scope you specify. |
 
 - Use source links to inspect the evidence for a claim and check any flags that affect the conclusion. In mathematical papers, look for ★ at theorem, lemma, and claim statements and at proof endings.

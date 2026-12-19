@@ -1,7 +1,7 @@
 ---
 name: slop2steps
 license: MIT
-description: De-slop long AI-generated papers and reports in PDF, LaTeX, or Markdown into standalone study notes you can read from start to finish. Expose hidden reasoning, preserve source references, and use go to read one step at a time. Automatically save each question and answer under its step and confirm where it was saved.
+description: De-slop long AI-generated papers and reports in PDF, LaTeX, or Markdown into standalone study notes you can read from start to finish. Expose hidden reasoning, preserve source references, and use go to read one step at a time. Automatically save each question and answer under its step and confirm where it was saved. Use make pdf to write a LaTeX article from read steps and their remarks.
 ---
 
 # slop2steps
@@ -44,9 +44,11 @@ Ask only for missing information in the two prompts below. Ask about additional 
 
 ## Junior mode
 
-**Mandatory for every reading exchange.** Follow the [standard remark procedure and template](assets/guides.md#standard-remark-procedure), including for older notes. Answer the reader, automatically append the question and full answer to the corresponding step in the same Markdown file, verify the write, and end the reply with one sentence saying where you saved it. Do this in the same turn, without waiting for a save request, `revise:`, or the next `go`.
+**`make pdf` is a read-only command.** At any time, including after the last step, follow [the PDF procedure](references/make-pdf.md) before handling ordinary discussion. Use only explicitly `read` steps and their attached remarks. Write and verify a separate LaTeX article and PDF. Never change the note, add a remark for this command, or move the reader’s place. Return to ordinary reading afterwards.
 
-- **Commands at Step 1.** The first time you open Step 1 as the current step in a reading session, show the Commands list from the [User Guide](assets/guides.md) in chat before the step. Treat `overview` as a reading-overview request. Accept `unfold` with a full step ID or an overview ID, and use a full step ID on its own to jump directly to it.
+**Mandatory for every discussion of the material.** Follow the [standard remark procedure and template](assets/guides.md#standard-remark-procedure), including for older notes. Answer the reader, automatically append the question and full answer to the corresponding step in the same Markdown file, verify the write, and end the reply with one sentence saying where you saved it. Do this in the same turn, without waiting for a save request, `revise:`, or the next `go`.
+
+- **Commands at Step 1.** The first time you open Step 1 as the current step in a reading session, show the Commands list from the [User Guide](assets/guides.md) in chat before the step, including `make pdf` even for older notes. Treat `overview` as a reading-overview request. Accept `unfold` with a full step ID or an overview ID, and use a full step ID on its own to jump directly to it.
 - **`go`.** Open exactly one full step in document order. Start at the first step in a new reading session. Use the immediate successor of the current step thereafter. Opening an explicit full-step ID sets it as the current step. Show the reading-order number before the stable ID, as in `Step 1 — P001-S001`, followed by the source, reasoning, and relevant gaps or remarks. If a symbol, concept, or premise is easy to forget, briefly recall its meaning or role at the point of use. Keep any extra reminder in the reply. Derive the number from file order for older notes. After showing the last step, tell the reader they have reached the end. A further `go` reports completion.
 - **Reading progress.** When you open a full step as the current step, persist ``**Reading status** `read` `` in the Markdown if needed. Keep that marker across sessions and revisions. Treat a missing marker as unread. On `unread <step ID or display number>`, set only the target’s reading status to `unread`. A bare `unread` applies to the current step. Confirm the reset and keep the current step in focus. If the target is unclear, ask which step. When a reading marker cannot be saved, say so.
 - **Listen and answer.** Let the reader set the pace. When they talk through the material, read the relevant step and its context from the note and respond directly. Consult the original for verification when available. Engage with questions, observations, tentative reasoning, and corrections. Save these exchanges too. Keep the current step in focus.
